@@ -3,8 +3,8 @@ window.COFFEE_YEAR_DATA = {
   "checked_on": "2026-10-18",
   "window": {
     "from": "2025-10-21",
-    "to": "2026-10-21",
-    "basis": "消费与企业记录按原始发布日期筛选；实际统计期另列。ICO 另列最近 12 个完整月的月均价格（2025-10—2026-09），2025-10 含日窗口之前的日期；2026-10 尚未完整，不补造月均值。"
+    "to": "2026-11-30",
+    "basis": "消费与企业记录按原始发布日期筛选，保留 2025-10-21—2026-11-30 已核验档案；实际统计期另列。ICO 连续生豆价格已滚动至最近 12 个完整月（2025-11—2026-10）；2026-11 尚未完整，不补造月均值。"
   },
   "coverage": "首批人工整理的官方公开资料，不是全行业完整数据库。记录缺少准确发布日时保持为空；不购买受限数据库，不补造国家胶囊份额或产品销量。",
   "sources": {
@@ -115,17 +115,69 @@ window.COFFEE_YEAR_DATA = {
       "url": "https://www.keurigdrpepper.com/liquid-espresso-concentrate-goes-global/",
       "date": "2026-09-28",
       "type": "企业原始披露"
+    },
+    "kdpAltaLaunch": {
+      "name": "Keurig Dr Pepper｜Keurig Alta™ 系统正式发布公告",
+      "url": "https://news.keurigdrpepper.com/2026-10-29-Keurig-Introduces-the-Keurig-Alta-System,-Ushering-in-a-New-Era-of-Coffee-Without-Limits",
+      "date": "2026-10-29",
+      "type": "企业原始披露"
+    },
+    "kdpQ3_2026": {
+      "name": "Keurig Dr Pepper｜2026 第三季度业绩公告",
+      "url": "https://news.keurigdrpepper.com/2026-11-03-Keurig-Dr-Pepper-Reports-Q3-Results-and-Reaffirms-Guidance-for-2026",
+      "date": "2026-11-03",
+      "type": "企业财务披露"
+    },
+    "dcnKdpLuckinQ3": {
+      "name": "Daily Coffee News｜KDP 与瑞幸 2026 Q3 业绩报道",
+      "url": "https://dailycoffeenews.com/2026/11/03/keurig-and-luckin-report-growth-amid-coffee-market-shifts/",
+      "date": "2026-11-03",
+      "type": "专业媒体公开报道"
+    },
+    "keurigAntitrust2026": {
+      "name": "Daily Coffee News｜联邦法官裁定 Keurig 胶囊反垄断案进入审理",
+      "url": "https://dailycoffeenews.com/2026/11/02/keurig-must-face-antitrust-claims-over-coffee-pods-judge-rules/",
+      "date": "2026-11-02",
+      "type": "专业媒体公开报道"
+    },
+    "icoOct2026": {
+      "name": "国际咖啡组织 ICO｜2026 年 10 月咖啡市场报告（CMR）",
+      "url": "https://ico.org/documents/cy2026-27/cmr-1026-e.pdf",
+      "date": "2026-11-13",
+      "type": "国际组织月报"
+    },
+    "ecfEudr2026": {
+      "name": "欧洲咖啡联合会 ECF｜EUDR 咖啡行业尽职调查指南（2026 年 10 月版）",
+      "url": "https://www.ecf-coffee.org/ecf-publishes-updated-eudr-due-diligence-guidance-for-the-coffee-sector-october-2026/",
+      "date": "2026-11-04",
+      "type": "行业协会指引"
+    },
+    "kraftHeinzSale2026": {
+      "name": "Daily Coffee News｜卡夫亨氏 6.5 亿美元出售北美咖啡业务（含 Tassimo）",
+      "url": "https://dailycoffeenews.com/2026/11/04/kraft-heinz-selling-north-american-coffee-business-for-650-million/",
+      "date": "2026-11-04",
+      "type": "专业媒体公开报道"
+    },
+    "evocaAcq2026": {
+      "name": "Daily Coffee News｜凯雷与 Park Square 拟收购 Evoca 咖啡机集团母公司",
+      "url": "https://dailycoffeenews.com/2026/11/23/investment-firms-acquiring-parent-company-of-italys-evoca-group/",
+      "date": "2026-11-23",
+      "type": "专业媒体公开报道"
+    },
+    "delonghiPro2026": {
+      "name": "Daily Coffee News｜德龙出资 6.625 亿欧元增持 La Marzocco 与 Eversys 至 88%",
+      "url": "https://dailycoffeenews.com/2026/10/23/delonghi-boosts-ownership-of-la-marzocco-and-eversys-business-to-88/",
+      "date": "2026-10-23",
+      "type": "专业媒体公开报道"
+    },
+    "bodumRecall2026": {
+      "name": "Daily Coffee News｜Bodum USA 召回约 590 万只法压壶（CPSC 公告）",
+      "url": "https://dailycoffeenews.com/2026/10/29/bodum-recalls-5-9-million-french-presses-after-burn-reports/",
+      "date": "2026-10-29",
+      "type": "监管召回报道"
     }
   },
   "prices": [
-    {
-      "month": "2025-10",
-      "value": 326.38,
-      "unit": "US cents/lb",
-      "source_url": "https://www.ico.org/documents/cy2025-26/cmr-1025-e.pdf",
-      "locator": "第 1 页，I-CIP 月均值",
-      "publication_date": null
-    },
     {
       "month": "2025-11",
       "value": 330.44,
@@ -211,6 +263,14 @@ window.COFFEE_YEAR_DATA = {
       "value": 262.18,
       "unit": "US cents/lb",
       "source_url": "https://www.ico.org/documents/cy2025-26/cmr-0926-e.pdf",
+      "locator": "第 1 页，I-CIP 月均值",
+      "publication_date": null
+    },
+    {
+      "month": "2026-10",
+      "value": 261.26,
+      "unit": "US cents/lb",
+      "source_url": "https://ico.org/documents/cy2026-27/cmr-1026-e.pdf",
       "locator": "第 1 页，I-CIP 月均值",
       "publication_date": null
     }
@@ -425,9 +485,370 @@ window.COFFEE_YEAR_DATA = {
       "period": "2026 年 6 月调查",
       "note": "居家制作咖啡的购买渠道；1 月为 23%；不是电商份额。",
       "source": "us"
+    },
+    {
+      "region": "全球",
+      "subject": "KDP（含 JDE Peet’s 并表）",
+      "metric": "净销售额",
+      "value": 7340,
+      "unit": "百万美元",
+      "period": "2026 第三季度",
+      "source": "kdpQ3_2026",
+      "note": "同比增长 70.6%（固定汇率 +70.1%），含并表 JDE Peet’s 约 26.5 亿美元；原 KDP 业务净销售额 +8.6%"
+    },
+    {
+      "region": "美国",
+      "subject": "KDP 美国咖啡分部",
+      "metric": "净销售额",
+      "value": 1020,
+      "unit": "百万美元",
+      "period": "2026 第三季度",
+      "source": "dcnKdpLuckinQ3",
+      "note": "同比增长 2.7%（约 10.2 亿美元）；经调整营业利润 3.53 亿美元（+11.4%），含集团 9,900 万美元关税退税中的一部分"
+    },
+    {
+      "region": "全球",
+      "subject": "ICO 生豆出口（罗布斯塔）",
+      "metric": "咖啡年度生豆出口量",
+      "value": 50.1,
+      "unit": "百万袋（60kg）",
+      "period": "2025/26 咖啡年度（2025-10—2026-09）",
+      "source": "icoOct2026",
+      "note": "同比增长 12.3%，历史上首次突破 5,000 万袋；占全球生豆总出口（123.93 百万袋）的 40.4%"
     }
   ],
   "events": [
+    {
+      "id": "evoca-acquisition-2026",
+      "date": "2026-11-23",
+      "period": "2026-11-18 宣布协议；预计 2027 上半年交割；金额未披露",
+      "category": "企业动态",
+      "region": "欧洲／意大利",
+      "tags": [
+        "咖啡机",
+        "商用设备"
+      ],
+      "status": "公开报道已核对；交易尚未交割",
+      "title": "凯雷与 Park Square 拟收购意大利 Evoca 咖啡机集团母公司",
+      "desc": "投资机构 Carlyle 与 Park Square Capital 宣布从 Lone Star Funds 关联方收购 Evoca Group（旗下含 Saeco、Gaggia、Necta 等）母公司全部股权，预计 2027 上半年完成。",
+      "impact": "Evoca 覆盖欧洲办公室、自动售货与专业浓缩设备渠道；股权与债务重组动向值得跟踪，但不直接改变家用胶囊兼容边界。",
+      "source": "evocaAcq2026",
+      "article": "group-history",
+      "sections": [
+        {
+          "title": "公开资料确认了什么",
+          "kind": "来源事实与日期",
+          "text": "Daily Coffee News 11 月 23 日报道，Carlyle 与 Park Square Capital 于 11 月 18 日达成协议，收购 Evoca 母公司 LSF9 Canto Midco 全部股本。交易对价未披露，预计 2027 上半年交割；此前媒体称方案涉及债转股重组。",
+          "refs": [
+            "evocaAcq2026"
+          ]
+        },
+        {
+          "title": "对胶囊与设备配件经营的意义",
+          "kind": "本站分析；非销量证据",
+          "text": "Evoca 旗下涵盖 Saeco、Gaggia 等欧洲知名设备品牌。财务投资人接手后，设备平台整合、商用耗材方案及零配件供应链策略可能调整，适合纳入欧洲商用／办公室设备跟踪清单。"
+        },
+        {
+          "title": "下一步验证什么",
+          "kind": "范围与待核验事项",
+          "text": "待核验：2027 上半年交割进展、旗下各品牌产品线规划是否调整，以及是否影响现有专业／半商用胶囊系统。"
+        }
+      ]
+    },
+    {
+      "id": "ico-oct-2026",
+      "date": "2026-11-13",
+      "period": "2026 年 10 月价格与库存；2025/26 咖啡年度出口统计",
+      "category": "供应链",
+      "region": "全球",
+      "tags": [
+        "生豆价格",
+        "原料结构"
+      ],
+      "status": "ICO 官方月报 PDF 已逐页核对",
+      "title": "ICO 10 月报告：综合指标微降至 261.26 美分／磅，罗布斯塔年出口首破 5,000 万袋",
+      "desc": "10 月 I-CIP 环比微降 0.3%，但内部明显分化：阿拉比卡各组上涨、美国认证库存降至 23 万袋（2002 年 1 月以来新低），罗布斯塔跌 2.0% 至 164.19 美分／磅且 2025/26 年度生豆出口占比首破 40%（达 40.4%）。",
+      "impact": "阿拉比卡偏紧而罗布斯塔放量拉大价差（纽约—伦敦套利扩至 132.54 美分／磅），可能促使大众预装胶囊与意式拼配继续调整罗豆比例，但国际生豆价不直接等于零售熟豆或胶囊采购价。",
+      "source": "icoOct2026",
+      "article": "price-transmission",
+      "sections": [
+        {
+          "title": "官方月报核对的核心数字",
+          "kind": "ICO 官方数据",
+          "text": "2026 年 10 月 I-CIP 月均 261.26 美分／磅（环比 −0.3%），10 月 1 日两年一度权重调整在方法学上拉低综合指标 2.48 美分／磅。巴西日晒、哥伦比亚水洗与其他水洗分别涨 1.5%、0.5% 与 1.7%，而罗布斯塔降 2.0% 至 164.19 美分／磅。月末美国阿拉比卡认证库存降至 23 万袋，伦敦罗布斯塔认证库存大增 29.9% 至 113 万袋。",
+          "refs": [
+            "icoOct2026"
+          ]
+        },
+        {
+          "title": "2025/26 咖啡年度供需与出口结构变化",
+          "kind": "来源事实与口径",
+          "text": "2025/26 咖啡年度全球生豆总出口 1.2393 亿袋（+1.3%），其中罗布斯塔生豆出口大增 12.3% 至 5,010 万袋（越南增 26.7% 至 2,637 万袋），首次突破 5,000 万袋且占生豆出口比重达 40.4%。同月报 Table 3 估算 2025/26 全球产量 1.836 亿袋、消费 1.806 亿袋，供需平衡由连续四年短缺转为结余 300 万袋。",
+          "refs": [
+            "icoOct2026"
+          ]
+        },
+        {
+          "title": "对胶囊与咖啡豆经营的意义",
+          "kind": "本站分析；非采购报价",
+          "text": "阿拉比卡与罗布斯塔价差扩大，会影响拼配成本与预装胶囊零售价策略；对可填充胶囊用户，现磨豆粉价格敏感度变化值得结合各市场实际零售价继续观察。本页年度数据折线图已同步滚动更新至 2025-11—2026-10。"
+        }
+      ]
+    },
+    {
+      "id": "ecf-eudr-guidance-2026",
+      "date": "2026-11-04",
+      "period": "2026-11-04 发布 10 月版指南；大中型企业 2026-12-30 生效",
+      "category": "政策回收",
+      "region": "欧洲",
+      "tags": [
+        "EUDR",
+        "欧盟合规"
+      ],
+      "status": "行业协会官方入口已核对",
+      "title": "欧洲咖啡联合会（ECF）发布更新版 EUDR 咖啡行业尽职调查指南",
+      "desc": "距欧盟零毁林法规（EUDR）2026 年 12 月 30 日全面适用不足两月，ECF 发布 2026 年 10 月版咖啡行业尽职调查指南，细化第 9–11 条信息收集、风险评估与缓释要求。",
+      "impact": "向欧盟出口咖啡豆或预填充咖啡胶囊的经营者须直接面对 EUDR 产地地理坐标与尽职调查声明要求；纯不锈钢／塑料空胶囊配件不属生豆商品，但捆绑咖啡粉销售时须核对适用范围。",
+      "source": "ecfEudr2026",
+      "article": "capsule-materials",
+      "sections": [
+        {
+          "title": "官方指引确认了什么",
+          "kind": "协会发布事实",
+          "text": "ECF 于 11 月 4 日上线 2026 年 10 月版 EUDR Due Diligence Guidance，明确法规将于 2026 年 12 月 30 日起适用于大中型经营者，2027 年 6 月 30 日起适用于小微企业，并针对咖啡供应链解释 EUDR 第 9 至 11 条义务。ECF 同时注明该指南不构成正式法律意见，须与法规原文及欧委会官方文件一并阅读。",
+          "refs": [
+            "ecfEudr2026"
+          ]
+        },
+        {
+          "title": "对胶囊与配件卖家的边界区分",
+          "kind": "本站分析；非法律意见",
+          "text": "如果业务只销售空的可重复填充胶囊、硅胶盖、铝箔封膜或压粉工具（不含咖啡原料），EUDR 针对的是咖啡生豆／烘焙豆／速溶等 HS 编码商品，但仍受欧盟 PPWR 包装法规与食品接触材料法规约束；若出口预填充胶囊或附带咖啡粉试饮装，则必须核验上游咖啡批次的 EUDR 合规声明。"
+        }
+      ]
+    },
+    {
+      "id": "kraft-heinz-coffee-sale-2026",
+      "date": "2026-11-04",
+      "period": "2026-11-04 宣布交易；预计 2027 年中交割",
+      "category": "企业动态",
+      "region": "美国／加拿大",
+      "tags": [
+        "Tassimo",
+        "品牌并购"
+      ],
+      "status": "公开报道已核对；交易待监管批准",
+      "title": "卡夫亨氏（Kraft Heinz）拟以 6.5 亿美元出售北美咖啡业务，含 Tassimo 等七品牌",
+      "desc": "卡夫亨氏宣布将包括 Maxwell House、Gevalia、Tassimo、Nabob、Yuban、Ethical Bean 与 Sanka 在内的北美咖啡业务出售给私募机构 One Rock Capital Partners，保留 30% 非控股股权。",
+      "impact": "北美 Tassimo 咖啡业务与两座烘焙工厂易主私募后，其北美单杯耗材推广与渠道定位可能变化，但交易尚待 2027 年中交割，不改变欧洲 JDE Peet’s 体系及既有机器规格。",
+      "source": "kraftHeinzSale2026",
+      "article": "group-history",
+      "sections": [
+        {
+          "title": "公开报道确认的交易条款",
+          "kind": "来源事实与日期",
+          "text": "Daily Coffee News 11 月 4 日报道，交易总估值 6.5 亿美元，卡夫亨氏保留 30% 非控股股权并预计获得约 5 亿美元税后净现金用于减债。标的涵盖 Maxwell House、Gevalia、Nabob、Yuban、Tassimo、Ethical Bean、Sanka 七个品牌，以及佛罗里达州 Jacksonville 与加拿大温哥华两处工厂和约 250 名全职员工，预计 2027 年中完成交割。",
+          "refs": [
+            "kraftHeinzSale2026"
+          ]
+        },
+        {
+          "title": "对胶囊系统与配件研究的意义",
+          "kind": "本站分析；非销量证据",
+          "text": "Tassimo 在北美与欧洲分属不同运营主体（欧洲由 JDE Peet’s／KDP 体系运营）。本交易仅涉卡夫亨氏北美咖啡资产，后续值得观察新东家对北美 Tassimo T DISC 与大众咖啡品牌的投入力度。"
+        }
+      ]
+    },
+    {
+      "id": "kdp-q3-2026",
+      "date": "2026-11-03",
+      "period": "2026 第三季度财务结果（2026-11-03 披露）",
+      "category": "企业动态",
+      "region": "欧美",
+      "tags": [
+        "胶囊系统",
+        "自有品牌"
+      ],
+      "status": "官方财报公告与媒体电话会纪要已核对",
+      "title": "KDP 2026 Q3 净销售额大增 70.6% 至 73.4 亿美元，美国咖啡微增 2.7% 且自有品牌渗透上升",
+      "desc": "并表 JDE Peet’s（贡献约 26.5 亿美元）推动 KDP 单季净销售额跃升；原美国咖啡分部销售额约 10.2 亿美元（+2.7%），管理层在电话会明确指出中低收入消费者价格更敏感，自有品牌在单杯领域渗透率上升。",
+      "impact": "单杯市场出现价格分层与自有品牌渗透上升，为性价比替代方案（含自有品牌预装胶囊与可填充方案）提供观察窗口，但管理层口径不能直接换算为可填充配件销量增长。",
+      "source": "kdpQ3_2026",
+      "article": "lavazza-results",
+      "sections": [
+        {
+          "title": "官方公告与电话会核对的数据",
+          "kind": "企业财务披露",
+          "text": "KDP 11 月 3 日公告显示，2026 Q3 净销售额同比增长 70.6% 至 73.4 亿美元（固定汇率 +70.1%），剔除 JDE Peet’s 后原业务增长 8.6%（量／组合 +6.5%、净定价 +2.1%）；GAAP 稀释 EPS 增 20.4% 至 0.59 美元，自由现金流 10.1 亿美元，并确认当季包含 9,900 万美元关税退税收益。据 Daily Coffee News 同日引述财报与电话会，JDE Peet’s 单季贡献约 26.5 亿美元，KDP 美国咖啡分部净销售额约 10.2 亿美元（+2.7%），经调整营业利润 3.53 亿美元（+11.4%）。",
+          "refs": [
+            "kdpQ3_2026",
+            "dcnKdpLuckinQ3"
+          ]
+        },
+        {
+          "title": "管理层关于消费者价格敏感度的表述",
+          "kind": "电话会观察与经营解读",
+          "text": "CEO Tim Cofer 在业绩电话会指出，美国中低收入家庭对咖啡价格更为敏感，部分消费者从单杯转向更便宜的研磨粉或速溶咖啡，同时“自有品牌（private label）在整体咖啡品类和单杯胶囊细分领域的渗透率均在提升”。这印证了单杯赛道正承受每杯成本压力；但对可填充胶囊而言，仍须与低价自有品牌预装 K-Cup 直接比较便利性与每杯成本。",
+          "refs": [
+            "dcnKdpLuckinQ3"
+          ]
+        },
+        {
+          "title": "分拆进度与口径边界",
+          "kind": "范围与待核验事项",
+          "text": "KDP 重申 2026 全年指引并继续推进分拆为两家独立上市公司的计划（目标仍为 2027 年初）。单季营业利润受益于关税退税，不宜简单外推为常态利润率；原分部同比仍受并购后品牌归属口径影响。"
+        }
+      ]
+    },
+    {
+      "id": "keurig-antitrust-ruling-2026",
+      "date": "2026-11-02",
+      "period": "2026-09-18 签发裁决、10-20 公开、11-02 报道；案件进入审理阶段",
+      "category": "胶囊系统",
+      "region": "美国",
+      "tags": [
+        "Keurig K-Cup",
+        "反垄断"
+      ],
+      "status": "公开媒体报道已核对；尚未作出最终实体判决",
+      "title": "美国联邦法官裁定 Keurig 须面对单杯咖啡胶囊反垄断与虚假广告指控",
+      "desc": "纽约南区联邦法官公开 139 页裁定书，驳回 Keurig 要求直接驳回全部核心诉求的动议，允许针对其 K-Cup 专利 2012 年到期后与烘焙商、包材设备商及分销商排他协议的部分反垄断与虚假广告指控进入庭审。",
+      "impact": "该案直接关系单杯胶囊生态中独立第三方耗材的准入与竞争边界；但裁定仅是“允许进入审理”，不等于法院已认定 Keurig 违法或立即改变现行专利／商业条款。",
+      "source": "keurigAntitrust2026",
+      "article": "capsule-compatibility",
+      "sections": [
+        {
+          "title": "裁定书公开的诉讼进展",
+          "kind": "司法程序事实",
+          "text": "Daily Coffee News 11 月 2 日报道，纽约南区联邦法官 Vernon S. Broderick 在 9 月 18 日作出、10 月 20 日公开的 139 页裁定中，拒绝在庭审前驳回原告（包括 San Francisco Bay Coffee 母公司 Rogers Family、TreeHouse Foods 及分销商 McLane）提出的多项核心反垄断与虚假广告主张，同时驳回了部分其他诉求。",
+          "refs": [
+            "keurigAntitrust2026"
+          ]
+        },
+        {
+          "title": "涉案争议焦点",
+          "kind": "原告指控范围（非定罪）",
+          "text": "裁定重点涉及 Keurig 与 Starbucks、Dunkin’、Peet’s、Caribou 等大型烘焙品牌签订的限制竞争单杯产品协议，以及限制包装与机械设备供应商服务竞争对手、限制分销商销售独立胶囊的合同条款。原告指控这些协议在核心 K-Cup 专利 2012 年到期后人为维持高价与支配地位。",
+          "refs": [
+            "keurigAntitrust2026"
+          ]
+        },
+        {
+          "title": "对第三方胶囊与配件经营的意义",
+          "kind": "本站分析；严守法律边界",
+          "text": "单杯系统“机器锁定耗材”一直是全球胶囊行业的商业核心与监管焦点。需严格区分：允许进入审理不等于最终败诉或赔偿；对第三方可填充滤杯卖家，仍应独立核对 Keurig 现有新机型（含 MultiStream 与新上市的 Alta）的专利与商标使用合规边界。"
+        }
+      ]
+    },
+    {
+      "id": "keurig-alta-launch-2026",
+      "date": "2026-10-29",
+      "period": "2026-10-29 正式发布；此前限时预售 24 小时内售罄",
+      "category": "胶囊系统",
+      "region": "美国",
+      "tags": [
+        "Keurig Alta",
+        "胶囊系统",
+        "材料回收"
+      ],
+      "status": "官方正式发布公告已核对",
+      "title": "Keurig 正式发布 Keurig Alta™ 无塑料咖啡片系统，主机售价 499.99 美元",
+      "desc": "继 9 月气候周预览后，Keurig 于 10 月 29 日正式在美国推出 Keurig Alta™ 系统：主机 499.99 美元、8 颗装植物基海藻涂层 AltaRounds 售价 9.99–10.99 美元，最高 10 Bar 萃取并向下兼容现有 K-Cup。",
+      "impact": "与 Nespresso 退出纸基胶囊形成鲜明对照：Keurig 正试图以“无塑料无铝压缩咖啡片＋高客单价主机＋兼容旧 K-Cup”切入意式与咖啡馆风味家庭场景，对现有 K-Cup 第三方生态的长期冲击值得持续追踪。",
+      "source": "kdpAltaLaunch",
+      "article": "alta-system",
+      "images": [
+        "keurig-alta"
+      ],
+      "sections": [
+        {
+          "title": "官方发布公告确认的核心规格与定价",
+          "kind": "企业原始披露",
+          "text": "KDP 10 月 29 日正式公告称，Keurig Alta™ 系统已于美国 KeurigAlta.com 上市，主机售价 499.99 美元（此前限时预售 24 小时内售罄）；配套 AltaRounds™ 压制咖啡片每盒 8 颗，售价 9.99–10.99 美元（折合约 1.25–1.37 美元／杯），首批上线 6 款 Keurig Alta 咖啡与意式风味，Peet’s Coffee 随后加入。机器自动读取咖啡片配方码，最高提供 10 Bar 压力并配集成奶泡机，同时向下兼容 K-Cup 胶囊。",
+          "refs": [
+            "kdpAltaLaunch"
+          ]
+        },
+        {
+          "title": "材料认证与环保宣称边界",
+          "kind": "制造商说明与对比",
+          "text": "公告称 AltaRounds 采用专有植物基涂层（含源自海藻的褐藻酸盐），已获 BPI 家庭与工业可堆肥认证及 NSF 认证，冲煮后咖啡渣与涂层成整块排出。结合 10 月初 Nespresso 宣布退出纸基胶囊回归铝胶囊的决定，两大巨头在单杯环保材料路线上出现明显分流——Alta 的长期保鲜期、高湿储存表现及实际复购率尚待市场验证。",
+          "refs": [
+            "kdpAltaLaunch",
+            "nespressoPaperExit"
+          ]
+        },
+        {
+          "title": "对可填充胶囊与配件经营的意义",
+          "kind": "本站分析；非销量预测",
+          "text": "Alta 售价 499.99 美元远高于常规 K-Cup 机型，初期受众偏高端家庭用户；虽然官方确认主机向下兼容 K-Cup，但第三方可填充 K-Cup 滤杯（尤其是金属或深杯结构）能否安全适配 Alta 的新萃取腔体与压力系统，绝不能凭“兼容 K-Cup”字样直接推定，必须等待实机测试。此外，AltaRounds 本身是封闭配方码压缩片，暂无开放第三方空壳结构。"
+        }
+      ]
+    },
+    {
+      "id": "bodum-recall-2026",
+      "date": "2026-10-29",
+      "period": "2026-10-29 CPSC 公告；涉 52 年间在美售出产品",
+      "category": "政策回收",
+      "region": "美国",
+      "tags": [
+        "产品安全",
+        "器具召回"
+      ],
+      "status": "监管召回报道已核对",
+      "title": "Bodum 在美召回约 590 万只玻璃法压壶，涉及 70 起破裂与 48 起烫伤报告",
+      "desc": "美国消费品安全委员会（CPSC）公告 Bodum USA 召回 8 个经典型号约 590 万只可替换玻璃壶身法压壶，指出金属勺搅拌造成的玻璃划痕可能导致后续冲煮时突然破裂烫伤。",
+      "impact": "大型经典咖啡器具也会因长期热冲击与机械划伤引发大规模安全召回；经营不锈钢／玻璃／塑料咖啡配件时，材料热稳定性、防烫提示与合规说明不可或缺。",
+      "source": "bodumRecall2026",
+      "article": "manual-brewing-equipment",
+      "sections": [
+        {
+          "title": "召回范围与原因",
+          "kind": "CPSC 公告报道",
+          "text": "Daily Coffee News 10 月 29 日援引 CPSC 公告报道，本次召回涵盖过去 52 年间在美国销售的 8 杯与 12 杯规格法压壶，涉及 Bistro、Brazil、Caffettiera、Chambord、Crema、Java、Jesper 与 Kenya 八个系列，累计收到 70 起使用中玻璃破裂报告（含 48 起烫伤）。",
+          "refs": [
+            "bodumRecall2026"
+          ]
+        },
+        {
+          "title": "对咖啡器具与胶囊配件卖家的警示",
+          "kind": "本站分析",
+          "text": "继今年 6 月 Kidisle KC101B 咖啡机因高温喷溅召回后，本次 Bodum 召回再次凸显美国 CPSC 对热饮器具烫伤隐患的严查。面向欧美市场销售不锈钢胶囊、压粉锤、玻璃分享壶或滤杯配件时，需在说明书中明确使用禁忌、耐温限制与防烫警示。"
+        }
+      ]
+    },
+    {
+      "id": "delonghi-lamarzocco-2026",
+      "date": "2026-10-23",
+      "period": "2026-10-16 完成交割；10-23 公开报道",
+      "category": "企业动态",
+      "region": "欧洲／意大利",
+      "tags": [
+        "咖啡机",
+        "集团整合"
+      ],
+      "status": "公开报道已核对",
+      "title": "德龙集团（De’Longhi）出资 6.625 亿欧元将 La Marzocco 与 Eversys 持股增至 88%",
+      "desc": "德龙集团向关联方 DLI Limited 收购专业咖啡业务部 26.46% 股权，对含 La Marzocco 与 Eversys 的专业板块实际持股升至 88.02%；该板块自 2023 年整合以来营收增长超 50%。",
+      "impact": "德龙持续加码高端商用半自动与全自动设备板块，巩固家用＋商用双轮布局；这是集团资本整合事件，不直接代表家用胶囊机销量增速。",
+      "source": "delonghiPro2026",
+      "article": "group-history",
+      "sections": [
+        {
+          "title": "公开资料确认的交易事实",
+          "kind": "来源事实与日期",
+          "text": "Daily Coffee News 10 月 23 日报道，德龙集团于 10 月 16 日完成向控股关联方 DLI Limited 购买专业咖啡事业部 26.46% 股权的交易，对价 6.625 亿欧元（约 7.44 亿美元），使其对 La Marzocco 与瑞士全自动机品牌 Eversys 合计有效持股从约 61.6% 提升至 88.02%（其余 11.98% 由少数股东持有）。德龙披露该专业板块营收较 2023 年宣布整合时已增长逾 50%。",
+          "refs": [
+            "delonghiPro2026"
+          ]
+        },
+        {
+          "title": "对咖啡设备与胶囊研究的参考",
+          "kind": "本站分析",
+          "text": "德龙同时是 Nespresso 与 Dolce Gusto 家用机型的主要合作制造商之一。读德龙财报时，应把专业商用板块（La Marzocco／Eversys）的高速增长与家用胶囊机／全自动机业务分开看，不把整体营收增长直接归因于胶囊机出货量。"
+        }
+      ]
+    },
     {
       "id": "recipe-greece-2026",
       "date": "2026-10-20",
@@ -1095,5 +1516,5 @@ window.COFFEE_YEAR_DATA = {
       ]
     }
   ],
-  "news_checked_on": "2026-10-21"
+  "news_checked_on": "2026-11-30"
 };

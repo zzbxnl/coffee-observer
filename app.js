@@ -37,11 +37,13 @@ function metricTable(list = year.metrics) {
 }
 function pricePanel() {
   const values = year.prices.map(p => p.value);
+  const firstMonth = year.prices[0].month;
+  const lastMonth = year.prices.at(-1).month;
   const min = Math.floor(Math.min(...values) / 20) * 20;
   const max = Math.ceil(Math.max(...values) / 20) * 20;
   const points = year.prices.map((p, i) => `${48 + i * 63},${205 - (p.value - min) / (max - min) * 155}`);
   const change = (values.at(-1) / values[0] - 1) * 100;
-  return `<section class="panel price-panel"><div class="section-head"><div><h2>过去 12 个完整月，生豆价格怎样变化？</h2><p>国际咖啡组织 ICO 综合指标 I-CIP · 月均值 · 美分／磅</p></div><strong class="price-change">${change.toFixed(1)}%<small>首尾月均值变化</small></strong></div><div class="chart-wrap"><svg viewBox="0 0 790 255" role="img" aria-label="2025年10月至2026年9月ICO综合指标月均价折线图，具体数据见下方表格"><title>ICO I-CIP 月均价：2025-10 至 2026-09</title>${[min, (min + max) / 2, max].map(v => { const y = 205 - (v - min) / (max - min) * 155; return `<line x1="43" x2="756" y1="${y}" y2="${y}" stroke="#e7eadf"/><text x="7" y="${y + 4}" font-size="11" fill="#7c887b">${v}</text>`; }).join('')}<polygon points="48,205 ${points.join(' ')} 741,205" fill="#dbe7d5" opacity=".6"/><polyline points="${points.join(' ')}" fill="none" stroke="#30634b" stroke-width="2.5"/>${year.prices.map((p, i) => { const [x, y] = points[i].split(','); return `<circle cx="${x}" cy="${y}" r="4" fill="#fff" stroke="#30634b" stroke-width="2"><title>${p.month}：${p.value.toFixed(2)} 美分／磅</title></circle><text x="${x}" y="234" text-anchor="middle" font-size="10" fill="#788674">${p.month.slice(2).replace('-', '/')}</text>`; }).join('')}</svg></div><p class="data-note">2025-10—2026-09 完整月度序列；2025-10 含日窗口之前的日期，2026-10 尚未完整。国际指标不等于你的熟豆或胶囊采购价，首尾变化也不是年度均价同比。</p><details><summary>展开 12 个月的数值与逐月出处</summary>${priceTable()}</details></section>`;
+  return `<section class="panel price-panel"><div class="section-head"><div><h2>过去 12 个完整月，生豆价格怎样变化？</h2><p>国际咖啡组织 ICO 综合指标 I-CIP · 月均值 · 美分／磅</p></div><strong class="price-change">${change.toFixed(1)}%<small>首尾月均值变化</small></strong></div><div class="chart-wrap"><svg viewBox="0 0 790 255" role="img" aria-label="${firstMonth}至${lastMonth} ICO综合指标月均价折线图，具体数据见下方表格"><title>ICO I-CIP 月均价：${firstMonth} 至 ${lastMonth}</title>${[min, (min + max) / 2, max].map(v => { const y = 205 - (v - min) / (max - min) * 155; return `<line x1="43" x2="756" y1="${y}" y2="${y}" stroke="#e7eadf"/><text x="7" y="${y + 4}" font-size="11" fill="#7c887b">${v}</text>`; }).join('')}<polygon points="48,205 ${points.join(' ')} 741,205" fill="#dbe7d5" opacity=".6"/><polyline points="${points.join(' ')}" fill="none" stroke="#30634b" stroke-width="2.5"/>${year.prices.map((p, i) => { const [x, y] = points[i].split(','); return `<circle cx="${x}" cy="${y}" r="4" fill="#fff" stroke="#30634b" stroke-width="2"><title>${p.month}：${p.value.toFixed(2)} 美分／磅</title></circle><text x="${x}" y="234" text-anchor="middle" font-size="10" fill="#788674">${p.month.slice(2).replace('-', '/')}</text>`; }).join('')}</svg></div><p class="data-note">${firstMonth}—${lastMonth} 最近 12 个完整月度序列；当月尚未完整时不补造月均值。国际指标不等于你的熟豆或胶囊采购价，首尾变化也不是年度均价同比。</p><details><summary>展开 12 个月的数值与逐月出处</summary>${priceTable()}</details></section>`;
 }
 function priceTable() { return `<div class="table-scroll" role="region" aria-label="ICO逐月价格与来源" tabindex="0"><table><thead><tr><th scope="col">月份</th><th scope="col">I-CIP 月均价（美分／磅）</th><th scope="col">原始报告</th></tr></thead><tbody>${year.prices.map(p => `<tr><td>${p.month}</td><td class="number-cell">${p.value.toFixed(2)}</td><td><a href="${esc(p.source_url)}" target="_blank" rel="noopener noreferrer">ICO 月报 · ${esc(p.locator)} ↗</a></td></tr>`).join('')}</tbody></table></div>`; }
 function articleCard(a) { const isSaved = saved.includes(a.id); return `<article class="article-card">${a.image?officialImage(a.image,true):''}<div class="card-top"><span class="tag">${esc(a.category)}</span><span aria-hidden="true" style="color:#93a18c;font-size:21px">${a.icon}</span></div><h3><button data-article="${a.id}">${esc(a.title)}</button></h3><p>${esc(a.desc)}</p><div class="card-footer"><span>${a.time} · ${a.sources.length} 个原始出处</span><button class="save ${isSaved ? 'saved' : ''}" data-save="${a.id}" aria-label="${isSaved ? '取消收藏' : '收藏'}：${esc(a.title)}" aria-pressed="${isSaved}">${isSaved ? '★' : '☆'}</button></div></article>`; }
@@ -91,7 +93,7 @@ function render() {
     page.innerHTML = heading('热点追踪', '近一年咖啡产业动态、原始报告与专业媒体资讯，按原始发布日期排列。', 'A YEAR IN COFFEE') + collectionPanel() + filters(['全部','人工选编','自动采集','中文摘要','美国','欧洲','加拿大','胶囊系统','消费报告','企业动态','设备配件','供应链','政策回收','研究与产区']) + `<label class="month-filter">按月份 <select id="news-month"><option value="">近一年全部</option>${months.map(month => `<option value="${month}" ${newsMonth === month ? 'selected' : ''}>${month}（${news.filter(n => n.date.startsWith(month)).length} 条）</option>`).join('')}</select></label><p class="search-hint">符合筛选 ${list.length} 条 · 已展示 ${Math.min(newsLimit, list.length)} 条</p>` + hint + (list.slice(0, newsLimit).map(n => newsCard(n)).join('') || empty()) + (list.length > newsLimit ? '<button class="pill load-more" data-more-news>再看 30 条</button>' : '');
   } else {
     const list = year.metrics.filter(m => regionMatch(m.region) && match(m));
-    page.innerHTML = heading('近一年数据观察', '先看连续价格，再看消费与企业披露。所有数据保留单位、统计期与原始来源。', 'DATA / 2025.10—2026.10') + `<p class="scope-note">${esc(year.window.basis)}</p>` + pricePanel() + `<div class="section-head"><div><h2>近一年发布的 ${year.metrics.length} 项关键统计</h2><p>各指标单位和分母不同，分别阅读，不作混合市场排名。</p></div><button class="text-link" data-download="metrics">下载统计 CSV ↓</button></div>` + filters(['全部','美国','欧洲','加拿大','全球']) + hint + metricTable(list) + `<div class="download-row"><button class="pill" data-download="prices">下载 12 个月价格 CSV ↓</button><button class="pill" data-download="events">下载资料与动态 CSV ↓</button><button class="pill" data-article="market-reports">历史国家消费比较（2023） →</button></div><p class="data-note">${esc(year.coverage)}</p>`;
+    page.innerHTML = heading('近一年数据观察', '先看连续价格，再看消费与企业披露。所有数据保留单位、统计期与原始来源。', `DATA / ${year.prices[0].month.replace('-', '.')}—${year.prices.at(-1).month.replace('-', '.')}`) + `<p class="scope-note">${esc(year.window.basis)}</p>` + pricePanel() + `<div class="section-head"><div><h2>近一年发布的 ${year.metrics.length} 项关键统计</h2><p>各指标单位和分母不同，分别阅读，不作混合市场排名。</p></div><button class="text-link" data-download="metrics">下载统计 CSV ↓</button></div>` + filters(['全部','美国','欧洲','加拿大','全球']) + hint + metricTable(list) + `<div class="download-row"><button class="pill" data-download="prices">下载 12 个月价格 CSV ↓</button><button class="pill" data-download="events">下载资料与动态 CSV ↓</button><button class="pill" data-article="market-reports">历史国家消费比较（2023） →</button></div><p class="data-note">${esc(year.coverage)}</p>`;
   }
 }
 function sectionContent(s) {
@@ -144,16 +146,30 @@ search.addEventListener('input', () => {
 });
 document.addEventListener('change', event => { if (event.target.id === 'news-month') { newsMonth = event.target.value; newsLimit = 30; render(); } });
 window.addEventListener('hashchange', () => navigate(location.hash.slice(1)));
-window.addEventListener('pageshow', event => { if (event.persisted && ['http:', 'https:'].includes(location.protocol)) location.reload(); });
+window.addEventListener('pageshow', event => { if (event.persisted && ['http:', 'https:'].includes(location.protocol) && Date.now() - lastNewsRefresh > 300000) void refreshNews(); });
 navigate(location.hash.slice(1) || 'home');
+window.__COFFEE_BOOT_OK__ = true;
+
+async function fetchFeedWithRetry(url) {
+  let lastError;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const response = await fetch(url, {cache:'no-store',signal:AbortSignal.timeout(20000)});
+      if (!response.ok) throw new Error('资讯库暂时不可用，当前仅显示人工选编。');
+      return await response.json();
+    } catch (error) {
+      lastError = error;
+      if (attempt === 0) await new Promise(resolve => setTimeout(resolve, 1500));
+    }
+  }
+  throw lastError;
+}
 
 async function refreshNews() {
   lastNewsRefresh=Date.now();
   try {
     const feedUrl = document.querySelector('meta[name="coffee-feed"]')?.content || '/api/coffee-news';
-    const response = await fetch(new URL(feedUrl, document.baseURI), {cache:'no-store',signal:AbortSignal.timeout(10000)});
-    if (!response.ok) throw new Error('资讯库暂时不可用，当前仅显示人工选编。');
-    const data = await response.json();
+    const data = await fetchFeedWithRetry(new URL(feedUrl, document.baseURI));
     collection = data.collection;
     const categories = {capsules:'胶囊系统',equipment:'设备配件',industry:'企业动态',consumption:'消费报告','supply-chain':'供应链',policy:'政策回收',research:'研究与产区',history:'产业历史'};
     const manualUrls = new Set(year.events.map(n => source[n.source].url.replace(/\/$/,'')));
@@ -162,16 +178,22 @@ async function refreshNews() {
       const date = n.publishedAt.slice(0,10);
       source[key] = {name:n.source.name,url:n.links.original,date};
       const originalTitle=n.originalTitle || n.title;
-      const translated=n.summaryOrigin==='model' && n.summaryModel==='coffee-digest';
+      const deepseek=n.summaryOrigin==='model' && n.summaryModel==='coffee-digest';
+      const editorialCn=n.summaryOrigin==='editorial';
+      const translated=deepseek || editorialCn;
       const region = /\b(U\.?S\.?|United States|American)\b/i.test(originalTitle) ? '美国' : /\b(Canada|Canadian)\b/i.test(originalTitle) ? '加拿大' : /\b(Europe|European|Germany|German|France|French|Italy|Italian|UK|United Kingdom|Britain|British|Spain|Spanish)\b/i.test(originalTitle) ? '欧洲' : '全球';
-      return {id:key,automatic:true,translated,originalTitle,title:n.title,desc:n.summary,date,region,source:key,category:categories[n.category] || '企业动态',tags:['自动采集',...(translated?['中文摘要']:[])],status:translated?'DeepSeek 中文摘要 · 待核验':'原文摘要 · 待处理',period:'原始发布日期 ' + date,impact:translated?'DeepSeek 仅依据来源标题和短摘要整理，未经人工核验；请结合原文判断。':'原文摘要未经人工核验，等待中文整理；请结合来源全文判断。',sections:[{title:translated?'中文事实摘要':'来源摘要',text:n.summary,refs:[key]},...(translated?[{title:'原文标题',text:originalTitle}]:[]),{title:'阅读说明',text:'摘要不等于完整报告。地区由标题关键词初分，可能需要修正；数字口径、事件状态及经营影响请以原始资料为准。'}]};
+      const statusLabel = deepseek ? 'DeepSeek 中文摘要 · 待核验' : editorialCn ? '中文编辑摘要 · 公开信源核对' : '原文摘要 · 待处理';
+      const impactText = deepseek ? 'DeepSeek 仅依据来源标题和短摘要整理，未经人工核验；请结合原文判断。' : editorialCn ? '依据公开信源标题与导语整理为中文摘要，未读取付费全文；请结合原文判断。' : '原文摘要未经人工核验，等待中文整理；请结合来源全文判断。';
+      return {id:key,automatic:true,translated,originalTitle,title:n.title,desc:n.summary,date,region,source:key,category:categories[n.category] || '企业动态',tags:['自动采集',...(translated?['中文摘要']:[])],status:statusLabel,period:'原始发布日期 ' + date,impact:impactText,sections:[{title:translated?'中文事实摘要':'来源摘要',text:n.summary,refs:[key]},...(translated?[{title:'原文标题',text:originalTitle}]:[]),{title:'阅读说明',text:'摘要不等于完整报告。地区由标题关键词初分，可能需要修正；数字口径、事件状态及经营影响请以原始资料为准。'}]};
     });
     news.splice(0,news.length,...manualNews,...automatic);
     news.sort((a,b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));
     feedError = data.truncated ? '资讯超过单次 2000 条上限，请缩小归档范围。' : '';
     const footer = document.querySelector('.footer span:last-child');
     if (footer) footer.textContent = '人工选编 + 自动采集 · 发布日期与统计期分开记录';
-  } catch (error) { feedError = ['TimeoutError','AbortError'].includes(error.name) ? '资讯库响应超时，当前仅显示人工选编。' : error.message || '读取失败，请稍后重试。'; }
+  } catch (error) {
+    if (!collection) feedError = ['TimeoutError','AbortError'].includes(error.name) ? '资讯库响应超时，当前仅显示人工选编。' : error.message || '读取失败，请稍后重试。';
+  }
   feedLoaded = true;
   if (state.view !== 'commerce' && !(state.view === 'research' && ['watchlist','records'].includes(state.detail))) render();
 }

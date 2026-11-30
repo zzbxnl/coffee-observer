@@ -14,8 +14,8 @@ function renderKnowledge(isSaved, hint) {
 }
 
 function renderHome(hint) {
-  const editorialOrder = ['nespresso-paper-exit-2026','kdp-coffee-ceo-2026','recipe-greece-2026','goodnews-uk-2026','twosome-us-2026','kdp-liquid-espresso-2026','alta-preview-2026','nca-fall-2026','kdp-q2-2026','germany-market-2025','nestle-fy2025','kdp-jde-acquisition','lavazza-fy2025','canada-consumption-2025','kdp-q3-2025','nca-specialty-2026','nca-spring-2026'];
-  const featured = editorialOrder.map(id => news.find(n => n.id === id)).filter(n => match(n) && (state.filter === '全部' || n.category === state.filter || n.tags?.includes(state.filter)));
+  const editorialOrder = ['keurig-alta-launch-2026','kdp-q3-2026','keurig-antitrust-ruling-2026','ico-oct-2026','ecf-eudr-guidance-2026','kraft-heinz-coffee-sale-2026','evoca-acquisition-2026','delonghi-lamarzocco-2026','bodum-recall-2026','nespresso-paper-exit-2026','kdp-coffee-ceo-2026','recipe-greece-2026','goodnews-uk-2026','twosome-us-2026','kdp-liquid-espresso-2026','alta-preview-2026','nca-fall-2026','kdp-q2-2026','germany-market-2025','nestle-fy2025','kdp-jde-acquisition','lavazza-fy2025','canada-consumption-2025','kdp-q3-2025','nca-specialty-2026','nca-spring-2026'];
+  const featured = editorialOrder.map(id => news.find(n => n.id === id)).filter(n => n && match(n) && (state.filter === '全部' || n.category === state.filter || n.tags?.includes(state.filter)));
   const latestPrice = year.prices.at(-1);
   const monthlyChange = (latestPrice.value / year.prices.at(-2).value - 1) * 100;
   page.innerHTML = `
@@ -24,29 +24,29 @@ function renderHome(hint) {
     <div class="editorial-layout">
       <div class="editorial-main">
         <section class="lead-story">
-          <div class="news-meta"><span class="tag gold">本期观察</span><span>胶囊 × 材料 × 使用体验</span></div>
-          <h2><a href="#news/nespresso-paper-exit-2026">纸基胶囊退出之后，哪些产品问题更值得做？</a></h2>
-          <p class="lead-deck">Nespresso（浓遇咖啡）官方 FAQ 已确认退出纸基胶囊系列，重新聚焦铝胶囊，并强调保鲜和风味保护。<b>10 月 8 日报道，10 月 21 日复核官方说明。</b></p>
-          <div class="lead-reading"><b>对可填充胶囊的经营解读</b><p>把兼容机型、出杯稳定性、清洗时间与盖膜寿命的证据做扎实，才能回应实际使用问题。材料路线变化本身，不能证明客户会迁移或销量会增长。</p></div>
-          <div class="lead-bottom"><span>依据：Nespresso 德国站 FAQ、Daily Coffee News</span><a href="#news/nespresso-paper-exit-2026">读事件、证据与解读 →</a></div>
+          <div class="news-meta"><span class="tag gold">本期观察</span><span>胶囊 × 新系统 × 环保材料分流</span></div>
+          <h2><a href="#news/keurig-alta-launch-2026">Keurig Alta™ 无塑料咖啡片系统正式上市（499.99 美元），与 Nespresso 退回铝胶囊形成路线对照</a></h2>
+          <p class="lead-deck">10 月 29 日 Keurig 在美国正式推出 Alta 主机与植物基海藻涂层 AltaRounds 压缩咖啡片（8 颗装 9.99–10.99 美元），支持最高 10 Bar 意式萃取并向下兼容 K-Cup。<b>10 月 29 日官方发布，11 月 30 日复核公告。</b></p>
+          <div class="lead-reading"><b>对可填充胶囊的经营解读</b><p>Nespresso 退出纸基胶囊回归铝壳，而 Keurig 押注植物基压缩片＋高客单价新主机，反映行业仍在保鲜、成本与合规间探索。Alta 虽兼容 K-Cup，但第三方金属／深杯可填充滤杯绝不能未经真机测试就宣称适配。</p></div>
+          <div class="lead-bottom"><span>依据：Keurig Dr Pepper 官方发布公告、Nespresso FAQ</span><a href="#news/keurig-alta-launch-2026">读事件、证据与解读 →</a></div>
         </section>
         <div class="insight-strip">
-          <a href="#news/recipe-greece-2026"><small>10 月 20 日 · 欧洲渠道</small><b>加拿大餐饮集团收购希腊咖啡连锁</b><span>收购到渠道采购之间，还有哪些事项待核验？</span></a>
-          <a href="#news/kdp-coffee-ceo-2026"><small>10 月 1 日 · 集团整合</small><b>KDP 公布未来咖啡公司 CEO 人选</b><span>11 月 3 日拟到任，2027 年初分拆仍为计划。</span></a>
-          <a href="#wiki/reusable-economics"><small>胶囊 · 使用成本</small><b>可填充到底省多少？代入参数看</b><span>把豆粉、盖膜、清洗与器具分摊分别算清楚。</span></a>
+          <a href="#news/kdp-q3-2026"><small>11 月 3 日 · 企业财报</small><b>KDP Q3 净销 73.4 亿美元，单杯自有品牌渗透上升</b><span>中低收入消费对价格更敏感，性价比替代与便利性同步博弈。</span></a>
+          <a href="#news/keurig-antitrust-ruling-2026"><small>11 月 2 日 · 单杯竞争</small><b>美联邦法官裁定 Keurig 胶囊反垄断案进入庭审</b><span>涉及 K-Cup 专利到期后与烘焙商、包材商协议（尚未终判）。</span></a>
+          <a href="#news/ico-oct-2026"><small>11 月 13 日 · 全球供给</small><b>ICO 10 月报：罗布斯塔年出口首破 5,000 万袋</b><span>占比 40.4%；美国阿拉比卡认证库存降至 2002 年来新低。</span></a>
         </div>
         <section class="home-feed"><div class="section-head"><div><h2>值得跟踪的变化</h2><p>原始资料、事件事实与本站解读一起读。</p></div><a href="#news" class="text-link">全部动态 →</a></div>
           ${filters(['全部','胶囊系统','消费报告','企业动态'])}${hint}
           ${featured.slice(0,6).map(n => newsCard(n)).join('') || empty()}
         </section>
-        <section class="home-feed"><div class="section-head"><div><h2>最新采集</h2><p>原始资讯与 DeepSeek 中文摘要 · 待人工核验</p></div><a href="#news" class="text-link">${news.length} 条动态 →</a></div>${news.filter(n => n.automatic && match(n)).slice(0,3).map(n => newsCard(n,true)).join('') || '<p class="data-note">' + (feedError ? esc(feedError) : '正在读取资讯库…') + '</p>'}</section>
+        <section class="home-feed"><div class="section-head"><div><h2>最新采集</h2><p>原始资讯与中文摘要 · 待人工核验</p></div><a href="#news" class="text-link">${news.length} 条动态 →</a></div>${news.filter(n => n.automatic && match(n)).slice(0,3).map(n => newsCard(n,true)).join('') || '<p class="data-note">' + (feedError ? esc(feedError) : '正在读取资讯库…') + '</p>'}</section>
         <section><div class="section-head"><div><h2>从问题进入百科</h2><p>原理、对照表、产业背景与实际使用。</p></div><a href="#wiki" class="text-link">全部专题 →</a></div>
           <div class="card-grid">${articles.filter(match).filter(a => ['system-comparison','capsule-compatibility','us-consumption','group-history'].includes(a.id)).map(articleCard).join('') || empty()}</div>
         </section>
       </div>
       <aside class="research-rail" aria-label="数据与研究专题">
         <section class="rail-panel"><h2>数据温度计</h2><p class="rail-intro">各自保留期间与单位</p>
-          <a class="rail-number" href="#wiki/price-transmission"><span>ICO 综合指标 · 2026-09</span><b>${latestPrice.value.toFixed(2)}<small> 美分／磅</small></b><em>环比 ${monthlyChange.toFixed(1)}% · 月均值</em></a>
+          <a class="rail-number" href="#wiki/price-transmission"><span>ICO 综合指标 · ${latestPrice.month}</span><b>${latestPrice.value.toFixed(2)}<small> 美分／磅</small></b><em>环比 ${monthlyChange.toFixed(1)}% · 月均值</em></a>
           <a class="rail-number" href="#news/nestle-fy2025"><span>Nespresso · 2025 全年</span><b>1.6<small>% RIG</small></b><em>定价 ＋4.4%，有机增长 ＋6.0%</em></a>
           <a class="rail-number" href="#news/germany-market-2025"><span>德国整豆 · 2025 全年</span><b>19.38<small> 万吨</small></b><em>协会披露的销量纪录</em></a>
           <a href="#markets" class="rail-link">查看 ${year.metrics.length} 项统计与连续价格 →</a>

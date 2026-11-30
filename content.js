@@ -4047,6 +4047,51 @@ window.COFFEE_CONTENT = {
         "products": "Kidisle KC101B（KC101B 型咖啡机）及对应设备的售后核对。",
         "action": "核对完整型号和官方范围，将召回机器从正常兼容试验中排除。",
         "unknown": "没有本店胶囊与本次召回的因果证据；其他机型不据此类推。"
+      },
+      "keurig-alta-launch-2026": {
+        "products": "Keurig Alta™ 新主机（499.99 美元）、AltaRounds™ 海藻植物基压缩咖啡片，以及向下兼容路径上的 K-Cup 耗材与第三方可填充滤杯。",
+        "action": "把 Keurig Alta 纳入新系统跟踪，关注其 K-Cup 兼容仓结构与 10 Bar 压力参数；在未拿到真机实测前，不对现有第三方可填充 K-Cup 滤杯宣称兼容 Alta。",
+        "unknown": "Alta 上市后的实际装机量、AltaRounds 长期货架保鲜表现、以及官方是否会推出专用可填充附件，均未取得独立数据。"
+      },
+      "kdp-q3-2026": {
+        "products": "K-Cup 预装与自有品牌单杯胶囊、JDE Peet’s 旗下 L’OR／Jacobs／Tassimo 体系，以及欧美性价比导向的可填充胶囊与磨豆配件。",
+        "action": "在欧美电商选品与定价中对照“低价自有品牌预装胶囊”和“可填充方案＋本地豆粉”的真实每杯成本差额，而非仅与原厂高价胶囊对比。",
+        "unknown": "自有品牌单杯渗透率的具体百分比、JDE Peet’s 各区域胶囊销量拆分及 2027 年初分拆后的渠道定价策略，尚未公开。"
+      },
+      "keurig-antitrust-ruling-2026": {
+        "products": "美国 K-Cup 兼容第三方预装胶囊、包材／灌装设备供应链及独立品牌单杯产品。",
+        "action": "持续追踪纽约南区联邦法院后续审理节点与和解／判决动向；同时继续严守现有产品专利、商标与兼容性表述规范，不因程序性裁定放松合规审核。",
+        "unknown": "庭审排期、最终实体判决结果及是否会触发协议条款调整，目前均未确定。"
+      },
+      "ico-oct-2026": {
+        "products": "面向欧洲与北美市场的拼配熟豆、预装意式胶囊（常含罗布斯塔拼配）及家庭现磨豆粉消费场景。",
+        "action": "结合 ICO 阿拉比卡偏紧与罗布斯塔放量的价差结构，跟踪目标国家零售端熟豆与原厂胶囊调价节奏，更新竞品价格观察记录。",
+        "unknown": "国际期货／指标价向各国零售端熟豆与胶囊终端标价传导的时滞与幅度，以及 2027 年巴西花期与厄尔尼诺实际减产影响，仍待后续月报核实。"
+      },
+      "ecf-eudr-guidance-2026": {
+        "products": "出口欧盟的咖啡生豆、烘焙豆、预填充胶囊及附带咖啡粉的礼盒套装；纯空壳可填充胶囊／配件主要适用包装与食品接触材料规范。",
+        "action": "若计划向欧盟销售含咖啡原料的商品，提前向供应商索取 EUDR 产地地理坐标与尽职调查参考编号；纯器具／空胶囊卖家重点对照欧盟 PPWR 与 LFGB／FCM 食品接触检测。",
+        "unknown": "欧盟各国主管部门在 2026-12-30 生效初期的抽查节奏与信息系统实操细则，仍需持续关注欧委会与 ECF 后续通告。"
+      },
+      "kraft-heinz-coffee-sale-2026": {
+        "products": "北美市场 Tassimo 胶囊耗材、Maxwell House 与 Gevalia 等大众零售咖啡品牌及相关第三方可填充配件。",
+        "action": "将北美 Tassimo 业务新东家 One Rock Capital 纳入渠道跟踪，观察 2027 年交割后北美 Tassimo 机型与耗材投放是否收缩或改版。",
+        "unknown": "交易监管审批结果、2027 年中交割后的品牌投资预算，以及是否波及北美 Tassimo 机器存量用户活跃度，均未披露。"
+      },
+      "evoca-acquisition-2026": {
+        "products": "Evoca 旗下 Saeco、Gaggia、Necta 等欧洲商用／办公室全自动与胶囊咖啡设备生态。",
+        "action": "跟踪 Evoca 交割后在欧洲办公室咖啡服务（OCS）与商用机型上的产品线与备件策略，作为评估欧洲商用配件需求的背景信号。",
+        "unknown": "交易具体估值、债转股后研发与渠道投入方向，以及是否涉及品牌拆分出售，均未公开。"
+      },
+      "delonghi-lamarzocco-2026": {
+        "products": "商用半自动（La Marzocco）、全自动（Eversys）与德龙家用咖啡机（含 Nespresso／Dolce Gusto 代工及 Dedica／Magnifica 系列）。",
+        "action": "引用德龙集团业绩数据时区分专业商用板块与家用咖啡机板块，评估家用设备配件需求时以对应家用产品线资料为准。",
+        "unknown": "德龙家用胶囊机逐型号出货量及各国家市场份额仍未在公开财报中单列。"
+      },
+      "bodum-recall-2026": {
+        "products": "玻璃法压壶、耐热玻璃分享壶及各类涉及热水／高压萃取的咖啡冲煮与胶囊配件。",
+        "action": "复核自有器具与配件说明书中的防烫警告、材质耐热测试、避免硬物刮擦及售后追溯批次号，降低欧美市场召回与平台下架风险。",
+        "unknown": "该召回是否会促使美国零售渠道或电商平台对玻璃咖啡器具收紧第三方安全测试准入，尚未有公开政策文件。"
       }
     },
     "policies": [
@@ -8177,6 +8222,126 @@ window.COFFEE_CONTENT = {
         "width": 800,
         "height": 800,
         "sha256": "0c14e818177fee5235d2fa0d4475c8d1b71338215b07c10f8774f520abbb7c74"
+      },
+      "store-vinted-11031419103": {
+        "file": "images/store-vinted-11031419103-e0757fdbc2.webp",
+        "subject": "MyReusable Nespresso Vertuo 不锈钢可填充胶囊套装（2 只装＋压粉锤＋刷）（Vinted UK 实拍原图）",
+        "owner": "Vinted UK 卖家 prythergch",
+        "kind": "listing",
+        "source": "https://www.vinted.co.uk/items/11031419103-myreusable-stainless-steel-reusable-coffee-pod-bundle-for-nespresso-vertuo-2-pack-tamper-brush",
+        "imageURL": "https://images1.vinted.net/t/01_00a12_1LG7CK9kcPdJXMp6sTkEiw1t/f800/726806bc.webp?s=ddfb3af2ae342135c527ab2c7618ce452821290a",
+        "checkedOn": "2026-11-30",
+        "width": 800,
+        "height": 450,
+        "sha256": "e0757fdbc21594ac275fa89d4bf8ad153b85b7ee3bc9e48b5acc0b00c6d48a84"
+      },
+      "store-vinted-10852464281": {
+        "file": "images/store-vinted-10852464281-3d4819c79b.webp",
+        "subject": "iCafilas Bosch Tassimo 220ml 可填充胶囊（塑料杯＋黄色硅胶盖＋量勺）（Vinted UK 实拍原图）",
+        "owner": "Vinted UK 卖家 zariiiyyyy",
+        "kind": "listing",
+        "source": "https://www.vinted.co.uk/items/10852464281-a-icafilas-reusable-coffee-capsule-or-compatible-refillable-pod-designed-for-bosch-tassimo",
+        "imageURL": "https://images1.vinted.net/t/01_00773_TUuX5nm9xaZimW77TAFLgCwV/f800/1004678f.webp?s=f4be0393c4e7657418d0e12c9102b407465bcb95",
+        "checkedOn": "2026-11-30",
+        "width": 600,
+        "height": 800,
+        "sha256": "3d4819c79b989113fa98b12978b97b941fc226c6ebfd307051029b3b458bcb28"
+      },
+      "store-vinted-10668474851": {
+        "file": "images/store-vinted-10668474851-03012891cf.webp",
+        "subject": "iCafilas Nespresso Original 不锈钢可填充意式胶囊（Vinted UK 实拍原图）",
+        "owner": "Vinted UK 卖家 spring-92",
+        "kind": "listing",
+        "source": "https://www.vinted.co.uk/items/10668474851-i-cafilas-nespresso-reusable-coffee-capsule-stainless-steel-refillable-espresso",
+        "imageURL": "https://images1.vinted.net/t/05_01bd3_bpiqhAHXfFbr8kHNJc7kL1gm/f800/29879faf.webp?s=daa8a76bc53f58192f2a02639ee9796559054da5",
+        "checkedOn": "2026-11-30",
+        "width": 800,
+        "height": 800,
+        "sha256": "03012891cf760f35646d258d98fdad4e10b1044c0cd6c3c80d4098a5df70635d"
+      },
+      "store-vinted-10839239913": {
+        "file": "images/store-vinted-10839239913-37990ed093.webp",
+        "subject": "iCafilas Dolce Gusto 可填充胶囊适配器（带量勺与刷）（Vinted UK 实拍原图）",
+        "owner": "Vinted UK 卖家 brit1bulldog",
+        "kind": "listing",
+        "source": "https://www.vinted.co.uk/items/10839239913-reusable-capsule-for-dolce-gusto-machine",
+        "imageURL": "https://images1.vinted.net/t/04_00aa0_JQxEmrPC9maVLPSZH3mHYrSk/f800/992d8005.webp?s=1b223dac6a521a437e4d1935e9032db70695e5f4",
+        "checkedOn": "2026-11-30",
+        "width": 600,
+        "height": 800,
+        "sha256": "37990ed093c7cc74b3e9a21dcbd876dac2af1111038678591197cf0ef382938e"
+      },
+      "store-vinted-10338797252": {
+        "file": "images/store-vinted-10338797252-d94051971b.webp",
+        "subject": "Triplot Nespresso OriginalLine 不锈钢可填充胶囊套装（含 5 只胶囊与工具）（Vinted UK 实拍原图）",
+        "owner": "Vinted UK 卖家 sing2026",
+        "kind": "listing",
+        "source": "https://www.vinted.co.uk/items/10338797252-triplot-reusable-coffee-capsule-set-for-nespresso-originalline",
+        "imageURL": "https://images1.vinted.net/t/02_00d14_nc4Hm97ZgSX7oQ2g7x3SUt8v/f800/31690029.webp?s=30d9193946fbdc206388ae028e1d0d1c3809fc0d",
+        "checkedOn": "2026-11-30",
+        "width": 600,
+        "height": 800,
+        "sha256": "d94051971b98ee07a32e9e1c31d1f591e7179039d968430a1a6be4acc997b8e0"
+      },
+      "store-vinted-10518300843": {
+        "file": "images/store-vinted-10518300843-6c068257a6.webp",
+        "subject": "Madama Dolce Gusto 不锈钢可填充胶囊套装（含硅胶盖、压粉器与双滤网）（Vinted UK 实拍原图）",
+        "owner": "Vinted UK 卖家 kmc246",
+        "kind": "listing",
+        "source": "https://www.vinted.co.uk/items/10518300843-reusable-coffee-pod-for-dolce-gusto",
+        "imageURL": "https://images1.vinted.net/t/04_026a7_VwLjThqM9XRczrkgiEpoqrCn/f800/20091af0.webp?s=4a07139efb9fee59ce9238896369096d9771c454",
+        "checkedOn": "2026-11-30",
+        "width": 800,
+        "height": 600,
+        "sha256": "6c068257a6b703e13e34f20cefe1dd8afc40055407cea8f1d68e84137c24afec"
+      },
+      "store-vinted-10224827156": {
+        "file": "images/store-vinted-10224827156-da6f18a133.webp",
+        "subject": "Poweeka Nespresso OriginalLine 不锈钢可填充胶囊套装（配铝箔盖膜）（Vinted UK 实拍原图）",
+        "owner": "Vinted UK 卖家 buywithpeaceofmind",
+        "kind": "listing",
+        "source": "https://www.vinted.co.uk/items/10224827156-reusable-stainless-steel-coffee-capsule-kit-compatible-with-nespresso-original-line",
+        "imageURL": "https://images1.vinted.net/t/02_00221_qobs3RoLTAZbQcdf7sct4yeF/f800/64174380.webp?s=06e2424d37138e3f19e954c3be990908b705750c",
+        "checkedOn": "2026-11-30",
+        "width": 450,
+        "height": 800,
+        "sha256": "da6f18a133e38c31c92bbd6d126accb5b11df2e7908a96c523e89af2e9a063d8"
+      },
+      "store-vinted-9255108948": {
+        "file": "images/store-vinted-9255108948-9dc71b349c.webp",
+        "subject": "Tassimo 可填充胶囊 2 只装（180ml＋60ml 塑料与橙色硅胶条码盖）（Vinted UK 实拍原图）",
+        "owner": "Vinted UK 卖家 cl1393",
+        "kind": "listing",
+        "source": "https://www.vinted.co.uk/items/9255108948-tassimo-reusable-capsules",
+        "imageURL": "https://images1.vinted.net/t/06_01f08_QTxUtNfDMGz6UZQ4wn9ZkfNk/f800/79afa859.webp?s=5b7bb07a244ac08b9f77ad2a5c64b51789e75772",
+        "checkedOn": "2026-11-30",
+        "width": 600,
+        "height": 800,
+        "sha256": "9dc71b349c83e686f8e14e406a8cdefc12f18e2b7eb46f2559bb0b9a44a33eed"
+      },
+      "store-vinted-10722730596": {
+        "file": "images/store-vinted-10722730596-a94178be57.webp",
+        "subject": "Evergreen Nespresso Original 不锈钢可填充胶囊套装（1 胶囊＋压粉锤＋刷＋勺）（Vinted UK 实拍原图）",
+        "owner": "Vinted UK 卖家 flyingpooks",
+        "kind": "listing",
+        "source": "https://www.vinted.co.uk/items/10722730596-evergreen-nespresso-compatible-reusable-coffee-capsule",
+        "imageURL": "https://images1.vinted.net/t/01_0239a_9WxbtV9fUVd5LvSbCeHSBS8c/f800/f827c3ff.webp?s=2b580bc4cb17474ca714a7e156808665f0fef940",
+        "checkedOn": "2026-11-30",
+        "width": 800,
+        "height": 600,
+        "sha256": "a94178be57d68230c165ffeda4c5f91077117fb929f6e61485873290f589ce31"
+      },
+      "store-vinted-10982892727": {
+        "file": "images/store-vinted-10982892727-bb225f6db0.webp",
+        "subject": "Nespresso 官方二手胶囊回收收纳桶（可装约 100 颗 Original 或 60 颗 Vertuo）（Vinted UK 实拍原图）",
+        "owner": "Vinted UK 卖家 mckimm",
+        "kind": "listing",
+        "source": "https://www.vinted.co.uk/items/10982892727-nespresso-capsule-recycling-bin",
+        "imageURL": "https://images1.vinted.net/t/03_01b1a_vdXiQPW4zxsWoat1RVS8Xari/f800/ce293aa3.webp?s=9abbc45d2005d38bb174cdc1bfeb73ebdd8e92ac",
+        "checkedOn": "2026-11-30",
+        "width": 540,
+        "height": 800,
+        "sha256": "bb225f6db01a088813d7444d28c3b2fcbf9c8b6ad7dbda4d32e9f36246e0d0c5"
       }
     }
   },
@@ -10298,7 +10463,7 @@ window.COFFEE_CONTENT = {
       }
     },
     "storeResearch": {
-      "checkedOn": "2026-10-23",
+      "checkedOn": "2026-11-30",
       "targetStoresPerPlatform": 10,
       "method": "全部26个平台均以10家不同店铺为目标。优先按原平台卖家ID去重；无编号时按商品页明确显示的卖家名称／经营主体去重，单独说明身份边界。相关候选不是销量前十。原站公开索引与第三方历史档案分列，核对日不等于报价日；历史档案不证明今天仍售或同一卖家仍在经营。俄罗斯部分店名待核，Alibaba为全球批发资料，不能当作欧美零售销量。推广分类只描述已有展示位证据。",
       "imagePolicy": "SKU 表只用对应平台商品页原图，保留商品编号、来源和核对时间；未公开卖家 SKU 或未核验子变体时明确标注，不以相似产品图替代。",
@@ -19725,6 +19890,606 @@ window.COFFEE_CONTENT = {
               "painRefs": []
             }
           ]
+        },
+        {
+          "id": "vinted-174121689",
+          "platform": "vinted",
+          "market": "GB",
+          "sellerId": "174121689",
+          "name": "prythergch",
+          "url": "https://www.vinted.co.uk/member/174121689",
+          "identitySource": "https://www.vinted.co.uk/items/11031419103-myreusable-stainless-steel-reusable-coffee-pod-bundle-for-nespresso-vertuo-2-pack-tamper-brush",
+          "checkedAt": "2026-11-30T15:30:00.000Z",
+          "shopSales": null,
+          "shopRating": {
+            "value": 5,
+            "count": 375,
+            "scope": "Vinted 卖家历史评价（非单品评分）"
+          },
+          "items": [
+            {
+              "id": "vinted-11031419103",
+              "listingId": "11031419103",
+              "listingIdType": "Vinted 商品编号",
+              "sellerSKU": null,
+              "name": "MyReusable Stainless Steel Reusable Coffee Pod Bundle for Nespresso Vertuo 2-Pack Tamper & Brush",
+              "zh": "MyReusable Nespresso Vertuo 不锈钢可填充胶囊套装（2 只装＋压粉锤＋刷）",
+              "system": "vertuo",
+              "type": "reusable",
+              "url": "https://www.vinted.co.uk/items/11031419103-myreusable-stainless-steel-reusable-coffee-pod-bundle-for-nespresso-vertuo-2-pack-tamper-brush",
+              "variant": "卖家实拍 2 只不锈钢螺旋盖 Vertuo 胶囊、金属压粉锤及小刷；标注二手“Very good”成色，称官网新品售 £45；兼容范围仅为卖家声明，未实测。",
+              "image": "store-vinted-11031419103",
+              "price": {
+                "amount": 15,
+                "currency": "GBP",
+                "quality": "live",
+                "offerType": "C2C 二手挂牌单价（Very good）",
+                "pack": "2 只不锈钢胶囊＋压粉锤＋清洁刷（二手 Very good）",
+                "observedAt": "2026-11-30T15:30:00.000Z",
+                "source": "https://www.vinted.co.uk/items/11031419103-myreusable-stainless-steel-reusable-coffee-pod-bundle-for-nespresso-vertuo-2-pack-tamper-brush",
+                "basis": "英国站公开商品页即时标价（不含 Vinted 买家保障费 £1.45，含保障费显示为 £16.45）；成色：Very good（二手）；个人账户挂牌（isBusiness: false）。",
+                "shipping": "英国站运费按买家所选承运商与收货地址另计；二手单件挂牌不可当作新品常态零售价。",
+                "promotions": []
+              },
+              "sales": null,
+              "revenue": null,
+              "rating": null,
+              "ratingCount": null,
+              "reviewScope": "Vinted 为单件 C2C 二手挂牌，无单品评分；卖家主页累计 375 条历史评价（折合 5/5），不作为本商品评分",
+              "placement": {
+                "type": "organic",
+                "source": "https://www.vinted.co.uk/catalog?search_text=reusable+coffee+capsule",
+                "observedAt": "2026-11-30T15:30:00.000Z",
+                "evidence": "英国站公开检索返回完整商品卡片且 isPromoted=false（无 Bump 推广标识）；仅作本次自然展示观察"
+              },
+              "shipping": "英国站个人卖家发货（Vinted 平台面单，运费按收货地址与快递方式另计）",
+              "checkedAt": "2026-11-30T15:30:00.000Z",
+              "freshness": "live",
+              "freshnessNote": "英国站公开页面即时读取（2026-11-30）；C2C 单件挂牌成交即下架",
+              "selection": "英国站公开检索相关候选（非销量前十）；按原生卖家 userId 去重，已剔除 1 条标题写 Tchibo Cafissimo 但盒面印 K-fee 的系统不一致候选（9628625096）",
+              "painRefs": []
+            }
+          ]
+        },
+        {
+          "id": "vinted-3138836007",
+          "platform": "vinted",
+          "market": "GB",
+          "sellerId": "3138836007",
+          "name": "zariiiyyyy",
+          "url": "https://www.vinted.co.uk/member/3138836007",
+          "identitySource": "https://www.vinted.co.uk/items/10852464281-a-icafilas-reusable-coffee-capsule-or-compatible-refillable-pod-designed-for-bosch-tassimo",
+          "checkedAt": "2026-11-30T15:30:00.000Z",
+          "shopSales": null,
+          "shopRating": {
+            "value": 5,
+            "count": 109,
+            "scope": "Vinted 卖家历史评价（非单品评分）"
+          },
+          "items": [
+            {
+              "id": "vinted-10852464281",
+              "listingId": "10852464281",
+              "listingIdType": "Vinted 商品编号",
+              "sellerSKU": null,
+              "name": "a iCafilas Reusable Coffee Capsule (or compatible refillable pod) designed for Bosch Tassimo",
+              "zh": "iCafilas Bosch Tassimo 220ml 可填充胶囊（塑料杯＋黄色硅胶盖＋量勺）",
+              "system": "tassimo",
+              "type": "reusable",
+              "url": "https://www.vinted.co.uk/items/10852464281-a-icafilas-reusable-coffee-capsule-or-compatible-refillable-pod-designed-for-bosch-tassimo",
+              "variant": "实拍外盒及说明书标明 BPA-free 塑料杯体、黄色 220ML 带条码硅胶盖与量勺（不含咖啡粉）；成色“New with tags”；未实测具体 Tassimo 机型。",
+              "image": "store-vinted-10852464281",
+              "price": {
+                "amount": 11,
+                "currency": "GBP",
+                "quality": "live",
+                "offerType": "C2C 二手挂牌单价（New with tags）",
+                "pack": "1 只 220ml 塑料杯＋硅胶条码盖＋量勺（全新带吊牌）",
+                "observedAt": "2026-11-30T15:30:00.000Z",
+                "source": "https://www.vinted.co.uk/items/10852464281-a-icafilas-reusable-coffee-capsule-or-compatible-refillable-pod-designed-for-bosch-tassimo",
+                "basis": "英国站公开商品页即时标价（不含 Vinted 买家保障费 £1.25，含保障费显示为 £12.25）；成色：New with tags（全新带吊牌）；个人账户挂牌（isBusiness: false）。",
+                "shipping": "英国站运费按买家所选承运商与收货地址另计；二手单件挂牌不可当作新品常态零售价。",
+                "promotions": []
+              },
+              "sales": null,
+              "revenue": null,
+              "rating": null,
+              "ratingCount": null,
+              "reviewScope": "Vinted 为单件 C2C 二手挂牌，无单品评分；卖家主页累计 109 条历史评价（折合 5/5），不作为本商品评分",
+              "placement": {
+                "type": "organic",
+                "source": "https://www.vinted.co.uk/catalog?search_text=reusable+coffee+capsule",
+                "observedAt": "2026-11-30T15:30:00.000Z",
+                "evidence": "英国站公开检索返回完整商品卡片且 isPromoted=false（无 Bump 推广标识）；仅作本次自然展示观察"
+              },
+              "shipping": "英国站个人卖家发货（Vinted 平台面单，运费按收货地址与快递方式另计）",
+              "checkedAt": "2026-11-30T15:30:00.000Z",
+              "freshness": "live",
+              "freshnessNote": "英国站公开页面即时读取（2026-11-30）；C2C 单件挂牌成交即下架",
+              "selection": "英国站公开检索相关候选（非销量前十）；按原生卖家 userId 去重，已剔除 1 条标题写 Tchibo Cafissimo 但盒面印 K-fee 的系统不一致候选（9628625096）",
+              "painRefs": []
+            }
+          ]
+        },
+        {
+          "id": "vinted-192846121",
+          "platform": "vinted",
+          "market": "GB",
+          "sellerId": "192846121",
+          "name": "spring-92",
+          "url": "https://www.vinted.co.uk/member/192846121",
+          "identitySource": "https://www.vinted.co.uk/items/10668474851-i-cafilas-nespresso-reusable-coffee-capsule-stainless-steel-refillable-espresso",
+          "checkedAt": "2026-11-30T15:30:00.000Z",
+          "shopSales": null,
+          "shopRating": {
+            "value": 5,
+            "count": 455,
+            "scope": "Vinted 卖家历史评价（非单品评分）"
+          },
+          "items": [
+            {
+              "id": "vinted-10668474851",
+              "listingId": "10668474851",
+              "listingIdType": "Vinted 商品编号",
+              "sellerSKU": null,
+              "name": "I Cafilas Nespresso Reusable Coffee Capsule Stainless steel Refillable  Espresso",
+              "zh": "iCafilas Nespresso Original 不锈钢可填充意式胶囊",
+              "system": "original",
+              "type": "reusable",
+              "url": "https://www.vinted.co.uk/items/10668474851-i-cafilas-nespresso-reusable-coffee-capsule-stainless-steel-refillable-espresso",
+              "variant": "实拍黑色原盒印有“Compatible With Nespresso Machines”及 Original 锥形金属胶囊图示；成色“New without tags”；未标明具体适配机型列表。",
+              "image": "store-vinted-10668474851",
+              "price": {
+                "amount": 15,
+                "currency": "GBP",
+                "quality": "live",
+                "offerType": "C2C 二手挂牌单价（New without tags）",
+                "pack": "盒装 1 套（具体内含数量未拆盒实拍，按原页单件挂牌记录）",
+                "observedAt": "2026-11-30T15:30:00.000Z",
+                "source": "https://www.vinted.co.uk/items/10668474851-i-cafilas-nespresso-reusable-coffee-capsule-stainless-steel-refillable-espresso",
+                "basis": "英国站公开商品页即时标价（不含 Vinted 买家保障费 £1.45，含保障费显示为 £16.45）；成色：New without tags（全新无吊牌）；个人账户挂牌（isBusiness: false）。",
+                "shipping": "英国站运费按买家所选承运商与收货地址另计；二手单件挂牌不可当作新品常态零售价。",
+                "promotions": []
+              },
+              "sales": null,
+              "revenue": null,
+              "rating": null,
+              "ratingCount": null,
+              "reviewScope": "Vinted 为单件 C2C 二手挂牌，无单品评分；卖家主页累计 455 条历史评价（折合 5/5），不作为本商品评分",
+              "placement": {
+                "type": "organic",
+                "source": "https://www.vinted.co.uk/catalog?search_text=reusable+coffee+capsule",
+                "observedAt": "2026-11-30T15:30:00.000Z",
+                "evidence": "英国站公开检索返回完整商品卡片且 isPromoted=false（无 Bump 推广标识）；仅作本次自然展示观察"
+              },
+              "shipping": "英国站个人卖家发货（Vinted 平台面单，运费按收货地址与快递方式另计）",
+              "checkedAt": "2026-11-30T15:30:00.000Z",
+              "freshness": "live",
+              "freshnessNote": "英国站公开页面即时读取（2026-11-30）；C2C 单件挂牌成交即下架",
+              "selection": "英国站公开检索相关候选（非销量前十）；按原生卖家 userId 去重，已剔除 1 条标题写 Tchibo Cafissimo 但盒面印 K-fee 的系统不一致候选（9628625096）",
+              "painRefs": []
+            }
+          ]
+        },
+        {
+          "id": "vinted-3197335840",
+          "platform": "vinted",
+          "market": "GB",
+          "sellerId": "3197335840",
+          "name": "brit1bulldog",
+          "url": "https://www.vinted.co.uk/member/3197335840",
+          "identitySource": "https://www.vinted.co.uk/items/10839239913-reusable-capsule-for-dolce-gusto-machine",
+          "checkedAt": "2026-11-30T15:30:00.000Z",
+          "shopSales": null,
+          "shopRating": {
+            "value": 5,
+            "count": 95,
+            "scope": "Vinted 卖家历史评价（非单品评分）"
+          },
+          "items": [
+            {
+              "id": "vinted-10839239913",
+              "listingId": "10839239913",
+              "listingIdType": "Vinted 商品编号",
+              "sellerSKU": null,
+              "name": "Reusable capsule for dolce gusto machine",
+              "zh": "iCafilas Dolce Gusto 可填充胶囊适配器（带量勺与刷）",
+              "system": "dolce-gusto",
+              "type": "accessories",
+              "url": "https://www.vinted.co.uk/items/10839239913-reusable-capsule-for-dolce-gusto-machine",
+              "variant": "实拍原盒标明“Reusable Capsule Adapter x1”，属 Dolce Gusto 胶囊仓转接／适配组件，非单独金属空杯；成色“New with tags”；未实测机型兼容性。",
+              "image": "store-vinted-10839239913",
+              "price": {
+                "amount": 5,
+                "currency": "GBP",
+                "quality": "live",
+                "offerType": "C2C 二手挂牌单价（New with tags）",
+                "pack": "1 套黑色翻盖适配器（盒面标 x1）＋量勺＋刷（全新带吊牌）",
+                "observedAt": "2026-11-30T15:30:00.000Z",
+                "source": "https://www.vinted.co.uk/items/10839239913-reusable-capsule-for-dolce-gusto-machine",
+                "basis": "英国站公开商品页即时标价（不含 Vinted 买家保障费 £0.95，含保障费显示为 £5.95）；成色：New with tags（全新带吊牌）；个人账户挂牌（isBusiness: false）。",
+                "shipping": "英国站运费按买家所选承运商与收货地址另计；二手单件挂牌不可当作新品常态零售价。",
+                "promotions": []
+              },
+              "sales": null,
+              "revenue": null,
+              "rating": null,
+              "ratingCount": null,
+              "reviewScope": "Vinted 为单件 C2C 二手挂牌，无单品评分；卖家主页累计 95 条历史评价（折合 5/5），不作为本商品评分",
+              "placement": {
+                "type": "organic",
+                "source": "https://www.vinted.co.uk/catalog?search_text=reusable+coffee+capsule",
+                "observedAt": "2026-11-30T15:30:00.000Z",
+                "evidence": "英国站公开检索返回完整商品卡片且 isPromoted=false（无 Bump 推广标识）；仅作本次自然展示观察"
+              },
+              "shipping": "英国站个人卖家发货（Vinted 平台面单，运费按收货地址与快递方式另计）",
+              "checkedAt": "2026-11-30T15:30:00.000Z",
+              "freshness": "live",
+              "freshnessNote": "英国站公开页面即时读取（2026-11-30）；C2C 单件挂牌成交即下架",
+              "selection": "英国站公开检索相关候选（非销量前十）；按原生卖家 userId 去重，已剔除 1 条标题写 Tchibo Cafissimo 但盒面印 K-fee 的系统不一致候选（9628625096）",
+              "painRefs": []
+            }
+          ]
+        },
+        {
+          "id": "vinted-141002790",
+          "platform": "vinted",
+          "market": "GB",
+          "sellerId": "141002790",
+          "name": "sing2026",
+          "url": "https://www.vinted.co.uk/member/141002790",
+          "identitySource": "https://www.vinted.co.uk/items/10338797252-triplot-reusable-coffee-capsule-set-for-nespresso-originalline",
+          "checkedAt": "2026-11-30T15:30:00.000Z",
+          "shopSales": null,
+          "shopRating": {
+            "value": 5,
+            "count": 38,
+            "scope": "Vinted 卖家历史评价（非单品评分）"
+          },
+          "items": [
+            {
+              "id": "vinted-10338797252",
+              "listingId": "10338797252",
+              "listingIdType": "Vinted 商品编号",
+              "sellerSKU": null,
+              "name": "Triplot Reusable Coffee Capsule Set – For Nespresso OriginalLine",
+              "zh": "Triplot Nespresso OriginalLine 不锈钢可填充胶囊套装（含 5 只胶囊与工具）",
+              "system": "original",
+              "type": "reusable",
+              "url": "https://www.vinted.co.uk/items/10338797252-triplot-reusable-coffee-capsule-set-for-nespresso-originalline",
+              "variant": "卖家实拍并明确说明原装 6 只现缺 1 只（实发 5 只不锈钢胶囊），附原盒、底座、工具及粘性铝箔盖膜，曾用于 L’OR 胶囊机；二手“Very good”成色。",
+              "image": "store-vinted-10338797252",
+              "price": {
+                "amount": 10,
+                "currency": "GBP",
+                "quality": "live",
+                "offerType": "C2C 二手挂牌单价（Very good）",
+                "pack": "5 只不锈钢胶囊（原 6 只缺 1 只）＋底座＋填装工具＋铝箔封膜（二手 Very good）",
+                "observedAt": "2026-11-30T15:30:00.000Z",
+                "source": "https://www.vinted.co.uk/items/10338797252-triplot-reusable-coffee-capsule-set-for-nespresso-originalline",
+                "basis": "英国站公开商品页即时标价（不含 Vinted 买家保障费 £1.20，含保障费显示为 £11.20）；成色：Very good（二手，明确缺 1 只胶囊）；个人账户挂牌（isBusiness: false）。",
+                "shipping": "英国站运费按买家所选承运商与收货地址另计；二手单件挂牌不可当作新品常态零售价。",
+                "promotions": []
+              },
+              "sales": null,
+              "revenue": null,
+              "rating": null,
+              "ratingCount": null,
+              "reviewScope": "Vinted 为单件 C2C 二手挂牌，无单品评分；卖家主页累计 38 条历史评价（折合 5/5），不作为本商品评分",
+              "placement": {
+                "type": "organic",
+                "source": "https://www.vinted.co.uk/catalog?search_text=reusable+coffee+capsule",
+                "observedAt": "2026-11-30T15:30:00.000Z",
+                "evidence": "英国站公开检索返回完整商品卡片且 isPromoted=false（无 Bump 推广标识）；仅作本次自然展示观察"
+              },
+              "shipping": "英国站个人卖家发货（Vinted 平台面单，运费按收货地址与快递方式另计）",
+              "checkedAt": "2026-11-30T15:30:00.000Z",
+              "freshness": "live",
+              "freshnessNote": "英国站公开页面即时读取（2026-11-30）；C2C 单件挂牌成交即下架",
+              "selection": "英国站公开检索相关候选（非销量前十）；按原生卖家 userId 去重，已剔除 1 条标题写 Tchibo Cafissimo 但盒面印 K-fee 的系统不一致候选（9628625096）",
+              "painRefs": []
+            }
+          ]
+        },
+        {
+          "id": "vinted-141763963",
+          "platform": "vinted",
+          "market": "GB",
+          "sellerId": "141763963",
+          "name": "kmc246",
+          "url": "https://www.vinted.co.uk/member/141763963",
+          "identitySource": "https://www.vinted.co.uk/items/10518300843-reusable-coffee-pod-for-dolce-gusto",
+          "checkedAt": "2026-11-30T15:30:00.000Z",
+          "shopSales": null,
+          "shopRating": {
+            "value": 5,
+            "count": 8,
+            "scope": "Vinted 卖家历史评价（非单品评分）"
+          },
+          "items": [
+            {
+              "id": "vinted-10518300843",
+              "listingId": "10518300843",
+              "listingIdType": "Vinted 商品编号",
+              "sellerSKU": null,
+              "name": "Reusable Coffee Pod for Dolce Gusto",
+              "zh": "Madama Dolce Gusto 不锈钢可填充胶囊套装（含硅胶盖、压粉器与双滤网）",
+              "system": "dolce-gusto",
+              "type": "reusable",
+              "url": "https://www.vinted.co.uk/items/10518300843-reusable-coffee-pod-for-dolce-gusto",
+              "variant": "实拍原盒印有意大利品牌“MADAMA FOR DOLCE GUSTO”及全部散件（不锈钢杯、灰色多孔硅胶盖、黑色压粉器、密封圈、2 片滤网）；成色“New with tags”。",
+              "image": "store-vinted-10518300843",
+              "price": {
+                "amount": 12,
+                "currency": "GBP",
+                "quality": "live",
+                "offerType": "C2C 二手挂牌单价（New with tags）",
+                "pack": "1 只不锈钢杯＋硅胶盖＋压粉器＋密封圈＋2 片金属滤网（全新带吊牌）",
+                "observedAt": "2026-11-30T15:30:00.000Z",
+                "source": "https://www.vinted.co.uk/items/10518300843-reusable-coffee-pod-for-dolce-gusto",
+                "basis": "英国站公开商品页即时标价（不含 Vinted 买家保障费 £1.30，含保障费显示为 £13.30）；成色：New with tags（全新未用）；个人账户挂牌（isBusiness: false）。",
+                "shipping": "英国站运费按买家所选承运商与收货地址另计；二手单件挂牌不可当作新品常态零售价。",
+                "promotions": []
+              },
+              "sales": null,
+              "revenue": null,
+              "rating": null,
+              "ratingCount": null,
+              "reviewScope": "Vinted 为单件 C2C 二手挂牌，无单品评分；卖家主页累计 8 条历史评价（折合 5/5），不作为本商品评分",
+              "placement": {
+                "type": "organic",
+                "source": "https://www.vinted.co.uk/catalog?search_text=reusable+coffee+capsule",
+                "observedAt": "2026-11-30T15:30:00.000Z",
+                "evidence": "英国站公开检索返回完整商品卡片且 isPromoted=false（无 Bump 推广标识）；仅作本次自然展示观察"
+              },
+              "shipping": "英国站个人卖家发货（Vinted 平台面单，运费按收货地址与快递方式另计）",
+              "checkedAt": "2026-11-30T15:30:00.000Z",
+              "freshness": "live",
+              "freshnessNote": "英国站公开页面即时读取（2026-11-30）；C2C 单件挂牌成交即下架",
+              "selection": "英国站公开检索相关候选（非销量前十）；按原生卖家 userId 去重，已剔除 1 条标题写 Tchibo Cafissimo 但盒面印 K-fee 的系统不一致候选（9628625096）",
+              "painRefs": []
+            }
+          ]
+        },
+        {
+          "id": "vinted-295931367",
+          "platform": "vinted",
+          "market": "GB",
+          "sellerId": "295931367",
+          "name": "buywithpeaceofmind",
+          "url": "https://www.vinted.co.uk/member/295931367",
+          "identitySource": "https://www.vinted.co.uk/items/10224827156-reusable-stainless-steel-coffee-capsule-kit-compatible-with-nespresso-original-line",
+          "checkedAt": "2026-11-30T15:30:00.000Z",
+          "shopSales": null,
+          "shopRating": {
+            "value": 4.9,
+            "count": 36,
+            "scope": "Vinted 卖家历史评价（非单品评分）"
+          },
+          "items": [
+            {
+              "id": "vinted-10224827156",
+              "listingId": "10224827156",
+              "listingIdType": "Vinted 商品编号",
+              "sellerSKU": null,
+              "name": "Reusable Stainless Steel Coffee Capsule Kit – Compatible with Nespresso Original Line",
+              "zh": "Poweeka Nespresso OriginalLine 不锈钢可填充胶囊套装（配铝箔盖膜）",
+              "system": "original",
+              "type": "reusable",
+              "url": "https://www.vinted.co.uk/items/10224827156-reusable-stainless-steel-coffee-capsule-kit-compatible-with-nespresso-original-line",
+              "variant": "实拍原盒印有 Original 轮廓图及附带铝箔封膜片，卖家说明为 Poweeka 出品，含不锈钢胶囊、封膜、勺与清洁工具；成色“New without tags”；具体只数待核。",
+              "image": "store-vinted-10224827156",
+              "price": {
+                "amount": 11,
+                "currency": "GBP",
+                "quality": "live",
+                "offerType": "C2C 二手挂牌单价（New without tags）",
+                "pack": "盒装不锈钢胶囊＋铝箔封膜＋量勺＋清洁刷（具体胶囊只数原页未写明）",
+                "observedAt": "2026-11-30T15:30:00.000Z",
+                "source": "https://www.vinted.co.uk/items/10224827156-reusable-stainless-steel-coffee-capsule-kit-compatible-with-nespresso-original-line",
+                "basis": "英国站公开商品页即时标价（不含 Vinted 买家保障费 £1.25，含保障费显示为 £12.25）；成色：New without tags（全新无吊牌）；个人账户挂牌（isBusiness: false）。",
+                "shipping": "英国站运费按买家所选承运商与收货地址另计；二手单件挂牌不可当作新品常态零售价。",
+                "promotions": []
+              },
+              "sales": null,
+              "revenue": null,
+              "rating": null,
+              "ratingCount": null,
+              "reviewScope": "Vinted 为单件 C2C 二手挂牌，无单品评分；卖家主页累计 36 条历史评价（折合 4.9/5），不作为本商品评分",
+              "placement": {
+                "type": "organic",
+                "source": "https://www.vinted.co.uk/catalog?search_text=reusable+coffee+capsule",
+                "observedAt": "2026-11-30T15:30:00.000Z",
+                "evidence": "英国站公开检索返回完整商品卡片且 isPromoted=false（无 Bump 推广标识）；仅作本次自然展示观察"
+              },
+              "shipping": "英国站个人卖家发货（Vinted 平台面单，运费按收货地址与快递方式另计）",
+              "checkedAt": "2026-11-30T15:30:00.000Z",
+              "freshness": "live",
+              "freshnessNote": "英国站公开页面即时读取（2026-11-30）；C2C 单件挂牌成交即下架",
+              "selection": "英国站公开检索相关候选（非销量前十）；按原生卖家 userId 去重，已剔除 1 条标题写 Tchibo Cafissimo 但盒面印 K-fee 的系统不一致候选（9628625096）",
+              "painRefs": []
+            }
+          ]
+        },
+        {
+          "id": "vinted-57343902",
+          "platform": "vinted",
+          "market": "GB",
+          "sellerId": "57343902",
+          "name": "cl1393",
+          "url": "https://www.vinted.co.uk/member/57343902",
+          "identitySource": "https://www.vinted.co.uk/items/9255108948-tassimo-reusable-capsules",
+          "checkedAt": "2026-11-30T15:30:00.000Z",
+          "shopSales": null,
+          "shopRating": {
+            "value": 5,
+            "count": 54,
+            "scope": "Vinted 卖家历史评价（非单品评分）"
+          },
+          "items": [
+            {
+              "id": "vinted-9255108948",
+              "listingId": "9255108948",
+              "listingIdType": "Vinted 商品编号",
+              "sellerSKU": null,
+              "name": "Tassimo Reusable capsules",
+              "zh": "Tassimo 可填充胶囊 2 只装（180ml＋60ml 塑料与橙色硅胶条码盖）",
+              "system": "tassimo",
+              "type": "reusable",
+              "url": "https://www.vinted.co.uk/items/9255108948-tassimo-reusable-capsules",
+              "variant": "卖家实拍 2 只黑色塑料杯配橙色条码硅胶盖（180ml 与 60ml），注明其中一只塑料件有轻微凹痕；成色“Good”；未实测条码识别稳定性。",
+              "image": "store-vinted-9255108948",
+              "price": {
+                "amount": 6.9,
+                "currency": "GBP",
+                "quality": "live",
+                "offerType": "C2C 二手挂牌单价（Good）",
+                "pack": "2 只装（180ml 与 60ml 各 1 只，二手 Good）",
+                "observedAt": "2026-11-30T15:30:00.000Z",
+                "source": "https://www.vinted.co.uk/items/9255108948-tassimo-reusable-capsules",
+                "basis": "英国站公开商品页即时标价（不含 Vinted 买家保障费 £1.05，含保障费显示为 £7.95）；成色：Good（二手，卖家注明一处轻凹痕）；个人账户挂牌（isBusiness: false）。",
+                "shipping": "英国站运费按买家所选承运商与收货地址另计；二手单件挂牌不可当作新品常态零售价。",
+                "promotions": []
+              },
+              "sales": null,
+              "revenue": null,
+              "rating": null,
+              "ratingCount": null,
+              "reviewScope": "Vinted 为单件 C2C 二手挂牌，无单品评分；卖家主页累计 54 条历史评价（折合 5/5），不作为本商品评分",
+              "placement": {
+                "type": "organic",
+                "source": "https://www.vinted.co.uk/catalog?search_text=reusable+coffee+capsule",
+                "observedAt": "2026-11-30T15:30:00.000Z",
+                "evidence": "英国站公开检索返回完整商品卡片且 isPromoted=false（无 Bump 推广标识）；仅作本次自然展示观察"
+              },
+              "shipping": "英国站个人卖家发货（Vinted 平台面单，运费按收货地址与快递方式另计）",
+              "checkedAt": "2026-11-30T15:30:00.000Z",
+              "freshness": "live",
+              "freshnessNote": "英国站公开页面即时读取（2026-11-30）；C2C 单件挂牌成交即下架",
+              "selection": "英国站公开检索相关候选（非销量前十）；按原生卖家 userId 去重，已剔除 1 条标题写 Tchibo Cafissimo 但盒面印 K-fee 的系统不一致候选（9628625096）",
+              "painRefs": []
+            }
+          ]
+        },
+        {
+          "id": "vinted-118069961",
+          "platform": "vinted",
+          "market": "GB",
+          "sellerId": "118069961",
+          "name": "flyingpooks",
+          "url": "https://www.vinted.co.uk/member/118069961",
+          "identitySource": "https://www.vinted.co.uk/items/10722730596-evergreen-nespresso-compatible-reusable-coffee-capsule",
+          "checkedAt": "2026-11-30T15:30:00.000Z",
+          "shopSales": null,
+          "shopRating": {
+            "value": 5,
+            "count": 55,
+            "scope": "Vinted 卖家历史评价（非单品评分）"
+          },
+          "items": [
+            {
+              "id": "vinted-10722730596",
+              "listingId": "10722730596",
+              "listingIdType": "Vinted 商品编号",
+              "sellerSKU": null,
+              "name": "Evergreen Nespresso compatible reusable coffee capsule",
+              "zh": "Evergreen Nespresso Original 不锈钢可填充胶囊套装（1 胶囊＋压粉锤＋刷＋勺）",
+              "system": "original",
+              "type": "reusable",
+              "url": "https://www.vinted.co.uk/items/10722730596-evergreen-nespresso-compatible-reusable-coffee-capsule",
+              "variant": "实拍说明书清晰标明 304 不锈钢（37×37×25mm，13.5g，粉量 4.5–4.8g），适配 Essenza、Citiz、Pixie、Lattissima、Inissia 等 Original 机型；二手“Good”成色。",
+              "image": "store-vinted-10722730596",
+              "price": {
+                "amount": 5,
+                "currency": "GBP",
+                "quality": "live",
+                "offerType": "C2C 二手挂牌单价（Good）",
+                "pack": "1 只 304 不锈钢胶囊＋金属压粉锤＋刷＋量勺（二手 Good）",
+                "observedAt": "2026-11-30T15:30:00.000Z",
+                "source": "https://www.vinted.co.uk/items/10722730596-evergreen-nespresso-compatible-reusable-coffee-capsule",
+                "basis": "英国站公开商品页即时标价（不含 Vinted 买家保障费 £0.95，含保障费显示为 £5.95）；成色：Good（二手）；个人账户挂牌（isBusiness: false）。",
+                "shipping": "英国站运费按买家所选承运商与收货地址另计；二手单件挂牌不可当作新品常态零售价。",
+                "promotions": []
+              },
+              "sales": null,
+              "revenue": null,
+              "rating": null,
+              "ratingCount": null,
+              "reviewScope": "Vinted 为单件 C2C 二手挂牌，无单品评分；卖家主页累计 55 条历史评价（折合 5/5），不作为本商品评分",
+              "placement": {
+                "type": "organic",
+                "source": "https://www.vinted.co.uk/catalog?search_text=reusable+coffee+capsule",
+                "observedAt": "2026-11-30T15:30:00.000Z",
+                "evidence": "英国站公开检索返回完整商品卡片且 isPromoted=false（无 Bump 推广标识）；仅作本次自然展示观察"
+              },
+              "shipping": "英国站个人卖家发货（Vinted 平台面单，运费按收货地址与快递方式另计）",
+              "checkedAt": "2026-11-30T15:30:00.000Z",
+              "freshness": "live",
+              "freshnessNote": "英国站公开页面即时读取（2026-11-30）；C2C 单件挂牌成交即下架",
+              "selection": "英国站公开检索相关候选（非销量前十）；按原生卖家 userId 去重，已剔除 1 条标题写 Tchibo Cafissimo 但盒面印 K-fee 的系统不一致候选（9628625096）",
+              "painRefs": []
+            }
+          ]
+        },
+        {
+          "id": "vinted-79856697",
+          "platform": "vinted",
+          "market": "GB",
+          "sellerId": "79856697",
+          "name": "mckimm",
+          "url": "https://www.vinted.co.uk/member/79856697",
+          "identitySource": "https://www.vinted.co.uk/items/10982892727-nespresso-capsule-recycling-bin",
+          "checkedAt": "2026-11-30T15:30:00.000Z",
+          "shopSales": null,
+          "shopRating": {
+            "value": 5,
+            "count": 512,
+            "scope": "Vinted 卖家历史评价（非单品评分）"
+          },
+          "items": [
+            {
+              "id": "vinted-10982892727",
+              "listingId": "10982892727",
+              "listingIdType": "Vinted 商品编号",
+              "sellerSKU": null,
+              "name": "Nespresso Capsule Recycling Bin",
+              "zh": "Nespresso 官方二手胶囊回收收纳桶（可装约 100 颗 Original 或 60 颗 Vertuo）",
+              "system": "nespresso-unconfirmed",
+              "type": "accessories",
+              "url": "https://www.vinted.co.uk/items/10982892727-nespresso-capsule-recycling-bin",
+              "variant": "实拍黑色带 NESPRESSO 压印标识回收桶，卖家说明可装约 100 颗 Original 或 60 颗 Vertuo 用后胶囊，属周边收纳配件；二手“Very good”成色。",
+              "image": "store-vinted-10982892727",
+              "price": {
+                "amount": 5,
+                "currency": "GBP",
+                "quality": "live",
+                "offerType": "C2C 二手挂牌单价（Very good）",
+                "pack": "1 只黑色官方回收桶（21.5×10×34cm，二手 Very good）",
+                "observedAt": "2026-11-30T15:30:00.000Z",
+                "source": "https://www.vinted.co.uk/items/10982892727-nespresso-capsule-recycling-bin",
+                "basis": "英国站公开商品页即时标价（不含 Vinted 买家保障费 £0.95，含保障费显示为 £5.95）；成色：Very good（二手周边配件）；个人账户挂牌（isBusiness: false）。",
+                "shipping": "英国站运费按买家所选承运商与收货地址另计；二手单件挂牌不可当作新品常态零售价。",
+                "promotions": []
+              },
+              "sales": null,
+              "revenue": null,
+              "rating": null,
+              "ratingCount": null,
+              "reviewScope": "Vinted 为单件 C2C 二手挂牌，无单品评分；卖家主页累计 512 条历史评价（折合 5/5），不作为本商品评分",
+              "placement": {
+                "type": "organic",
+                "source": "https://www.vinted.co.uk/catalog?search_text=reusable+coffee+capsule",
+                "observedAt": "2026-11-30T15:30:00.000Z",
+                "evidence": "英国站公开检索返回完整商品卡片且 isPromoted=false（无 Bump 推广标识）；仅作本次自然展示观察"
+              },
+              "shipping": "英国站个人卖家发货（Vinted 平台面单，运费按收货地址与快递方式另计）",
+              "checkedAt": "2026-11-30T15:30:00.000Z",
+              "freshness": "live",
+              "freshnessNote": "英国站公开页面即时读取（2026-11-30）；C2C 单件挂牌成交即下架",
+              "selection": "英国站公开检索相关候选（非销量前十）；按原生卖家 userId 去重，已剔除 1 条标题写 Tchibo Cafissimo 但盒面印 K-fee 的系统不一致候选（9628625096）",
+              "painRefs": []
+            }
+          ]
         }
       ],
       "platforms": [
@@ -19866,7 +20631,7 @@ window.COFFEE_CONTENT = {
           "market": "WW",
           "checkedAt": "2026-10-21T15:40:46.681Z",
           "status": 200,
-          "accessNote": "公开入口可返回页面，但未取得能同时核对卖家、商品、规格、价格及原图的完整记录"
+          "accessNote": "2026-11-30 复查：公开检索页返回 14 条商品卡片 ID 与图片，但未登录状态下商品详情页为空壳／登录限制，无法核实商品标题、币种、规格与商户主体，故暂不录入店铺或猜测线索。"
         },
         {
           "id": "emag",
@@ -19961,12 +20726,12 @@ window.COFFEE_CONTENT = {
         {
           "id": "vinted",
           "targetStores": 10,
-          "queryURL": "https://www.vinted.com/catalog?search_text=reusable%20coffee%20capsule",
+          "queryURL": "https://www.vinted.co.uk/catalog?search_text=reusable+coffee+capsule",
           "query": "reusable coffee capsule",
           "market": "US",
           "checkedAt": "2026-10-21T15:40:53.106Z",
           "status": 403,
-          "accessNote": "后台公开入口返回 HTTP 403；未取得可核对的店铺、商品与报价"
+          "accessNote": "2026-11-30 英国站公开读取 10/10 家不同个人卖家（原生 userId 去重）、10 件实拍原图与即时 GBP 挂牌价（含全新与二手成色，单独标明买家保障费）；已目视剔除 1 条盒面系统不符候选。属 C2C 二手流转观察，非新品商业销量。"
         },
         {
           "id": "zalando",
