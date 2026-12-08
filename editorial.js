@@ -14,7 +14,7 @@ function renderKnowledge(isSaved, hint) {
 }
 
 function renderHome(hint) {
-  const editorialOrder = ['keurig-alta-launch-2026','kdp-q3-2026','keurig-antitrust-ruling-2026','ico-oct-2026','ecf-eudr-guidance-2026','kraft-heinz-coffee-sale-2026','evoca-acquisition-2026','delonghi-lamarzocco-2026','bodum-recall-2026','nespresso-paper-exit-2026','kdp-coffee-ceo-2026','recipe-greece-2026','goodnews-uk-2026','twosome-us-2026','kdp-liquid-espresso-2026','alta-preview-2026','nca-fall-2026','kdp-q2-2026','germany-market-2025','nestle-fy2025','kdp-jde-acquisition','lavazza-fy2025','canada-consumption-2025','kdp-q3-2025','nca-specialty-2026','nca-spring-2026'];
+  const editorialOrder = ['lavazza-ivs-clearance-2026','ico-nov-2026','kdp-board-split-2026','nestle-cyber-probe-2026','india-crop-decline-2026','keurig-alta-launch-2026','kdp-q3-2026','keurig-antitrust-ruling-2026','ico-oct-2026','ecf-eudr-guidance-2026','kraft-heinz-coffee-sale-2026','evoca-acquisition-2026','delonghi-lamarzocco-2026','bodum-recall-2026','nespresso-paper-exit-2026','kdp-coffee-ceo-2026','recipe-greece-2026','goodnews-uk-2026','twosome-us-2026','kdp-liquid-espresso-2026','alta-preview-2026','nca-fall-2026','kdp-q2-2026','germany-market-2025','nestle-fy2025','kdp-jde-acquisition','lavazza-fy2025','canada-consumption-2025','kdp-q3-2025','nca-specialty-2026','nca-spring-2026'];
   const featured = editorialOrder.map(id => news.find(n => n.id === id)).filter(n => n && match(n) && (state.filter === '全部' || n.category === state.filter || n.tags?.includes(state.filter)));
   const latestPrice = year.prices.at(-1);
   const monthlyChange = (latestPrice.value / year.prices.at(-2).value - 1) * 100;
@@ -24,16 +24,16 @@ function renderHome(hint) {
     <div class="editorial-layout">
       <div class="editorial-main">
         <section class="lead-story">
-          <div class="news-meta"><span class="tag gold">本期观察</span><span>胶囊 × 新系统 × 环保材料分流</span></div>
-          <h2><a href="#news/keurig-alta-launch-2026">Keurig Alta™ 无塑料咖啡片系统正式上市（499.99 美元），与 Nespresso 退回铝胶囊形成路线对照</a></h2>
-          <p class="lead-deck">10 月 29 日 Keurig 在美国正式推出 Alta 主机与植物基海藻涂层 AltaRounds 压缩咖啡片（8 颗装 9.99–10.99 美元），支持最高 10 Bar 意式萃取并向下兼容 K-Cup。<b>10 月 29 日官方发布，11 月 30 日复核公告。</b></p>
-          <div class="lead-reading"><b>对可填充胶囊的经营解读</b><p>Nespresso 退出纸基胶囊回归铝壳，而 Keurig 押注植物基压缩片＋高客单价新主机，反映行业仍在保鲜、成本与合规间探索。Alta 虽兼容 K-Cup，但第三方金属／深杯可填充滤杯绝不能未经真机测试就宣称适配。</p></div>
-          <div class="lead-bottom"><span>依据：Keurig Dr Pepper 官方发布公告、Nespresso FAQ</span><a href="#news/keurig-alta-launch-2026">读事件、证据与解读 →</a></div>
+          <div class="news-meta"><span class="tag gold">本期观察</span><span>欧洲渠道 × 商用整合 × 成本波动</span></div>
+          <h2><a href="#news/lavazza-ivs-clearance-2026">欧盟委员会无条件批准拉瓦萨集团（Lavazza）全资控股自动售饮巨头 IVS Group</a></h2>
+          <p class="lead-deck">11 月 26 日，欧盟委员会按简易合并审查程序无条件放行 Luigi Lavazza S.p.A. 收购卢森堡 IVS Group S.A. 单独控制权，为拉瓦萨 2027 年完成全资接管、成为欧洲头部自动售饮运营商扫清监管障碍。<b>11 月 26 日欧盟获批，12 月 8 日核对公开报道。</b></p>
+          <div class="lead-reading"><b>对胶囊与欧洲渠道的经营解读</b><p>继凯雷与 Park Square 拟收购 Evoca 集团母公司后，拉瓦萨获批控股 IVS 再次凸显欧洲离家与办公渠道加速一体化。研究欧洲咖啡市场时须严格区分商用售饮／OCS 体系（BLUE、Espresso Point）与家用 A Modo Mio 及第三方可填充胶囊需求边界。</p></div>
+          <div class="lead-bottom"><span>依据：Eunews 欧盟审批报道、World Coffee Portal</span><a href="#news/lavazza-ivs-clearance-2026">读事件、证据与解读 →</a></div>
         </section>
         <div class="insight-strip">
-          <a href="#news/kdp-q3-2026"><small>11 月 3 日 · 企业财报</small><b>KDP Q3 净销 73.4 亿美元，单杯自有品牌渗透上升</b><span>中低收入消费对价格更敏感，性价比替代与便利性同步博弈。</span></a>
-          <a href="#news/keurig-antitrust-ruling-2026"><small>11 月 2 日 · 单杯竞争</small><b>美联邦法官裁定 Keurig 胶囊反垄断案进入庭审</b><span>涉及 K-Cup 专利到期后与烘焙商、包材商协议（尚未终判）。</span></a>
-          <a href="#news/ico-oct-2026"><small>11 月 13 日 · 全球供给</small><b>ICO 10 月报：罗布斯塔年出口首破 5,000 万袋</b><span>占比 40.4%；美国阿拉比卡认证库存降至 2002 年来新低。</span></a>
+          <a href="#news/ico-nov-2026"><small>12 月 2 日 · 国际生豆价</small><b>ICO 11 月指标回落 5.8% 至 246.00 美分／磅</b><span>创近 12 个月滚动低位；罗布斯塔月均再跌 8.3% 至 150.56 美分。</span></a>
+          <a href="#news/kdp-board-split-2026"><small>11 月 30 日 · 集团分拆</small><b>KDP 任命 4 名新独董，推进 2027 年初全球咖啡公司分拆</b><span>12 月 1 日生效；分拆后将统筹 K-Cup、Alta 与原 JDE Peet’s 资产。</span></a>
+          <a href="#news/nestle-cyber-probe-2026"><small>12 月 8 日 · 风险跟踪</small><b>雀巢调查潜在网络攻击宣称，称正常运营暂未受影响</b><span>黑客宣称窃取 51 GB 内部目录数据；Nespresso 等业务运转如常。</span></a>
         </div>
         <section class="home-feed"><div class="section-head"><div><h2>值得跟踪的变化</h2><p>原始资料、事件事实与本站解读一起读。</p></div><a href="#news" class="text-link">全部动态 →</a></div>
           ${filters(['全部','胶囊系统','消费报告','企业动态'])}${hint}

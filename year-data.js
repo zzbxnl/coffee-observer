@@ -3,8 +3,8 @@ window.COFFEE_YEAR_DATA = {
   "checked_on": "2026-10-18",
   "window": {
     "from": "2025-10-21",
-    "to": "2026-11-30",
-    "basis": "消费与企业记录按原始发布日期筛选，保留 2025-10-21—2026-11-30 已核验档案；实际统计期另列。ICO 连续生豆价格已滚动至最近 12 个完整月（2025-11—2026-10）；2026-11 尚未完整，不补造月均值。"
+    "to": "2026-12-08",
+    "basis": "消费与企业记录按原始发布日期筛选，保留 2025-10-21—2026-12-08 已核验档案；实际统计期另列。ICO 连续生豆价格已滚动至最近 12 个完整月（2025-12—2026-11）；2026-12 尚未完整，不补造月均值。"
   },
   "coverage": "首批人工整理的官方公开资料，不是全行业完整数据库。记录缺少准确发布日时保持为空；不购买受限数据库，不补造国家胶囊份额或产品销量。",
   "sources": {
@@ -175,17 +175,45 @@ window.COFFEE_YEAR_DATA = {
       "url": "https://dailycoffeenews.com/2026/10/29/bodum-recalls-5-9-million-french-presses-after-burn-reports/",
       "date": "2026-10-29",
       "type": "监管召回报道"
+    },
+    "icoNov2026": {
+      "name": "国际咖啡组织 ICO｜2026 年 11 月综合指标价格表（I-CIP）",
+      "url": "https://ico.org/documents/prices/I-CIP_11.2026.pdf",
+      "date": "2026-12-02",
+      "type": "国际组织月度数据"
+    },
+    "ecLavazzaIvs2026": {
+      "name": "Eunews｜欧盟委员会无条件批准拉瓦萨集团收购 IVS Group",
+      "url": "https://www.eunews.it/en/2026/11/26/the-eu-commission-has-given-the-green-light-to-lavazzas-acquisition-of-the-ivs-group/",
+      "date": "2026-11-26",
+      "type": "监管审批公开报道"
+    },
+    "wcpLavazzaIvs2026": {
+      "name": "World Coffee Portal｜拉瓦萨获欧盟批准推进 2027 年全面收购 IVS Group",
+      "url": "https://www.worldcoffeeportal.com/news/lavazza-gets-green-light-for-2027-ivs-group-takeover/",
+      "date": "2026-11-27",
+      "type": "专业媒体公开报道"
+    },
+    "kdpBoard2026": {
+      "name": "Keurig Dr Pepper｜宣布任命 4 名新独立董事（推进 2027 年初业务分拆）",
+      "url": "https://news.keurigdrpepper.com/2026-11-30-Keurig-Dr-Pepper-Announces-Four-New-Independent-Directors",
+      "date": "2026-11-30",
+      "type": "企业原始披露"
+    },
+    "dcnIndiaCrop2026": {
+      "name": "Daily Coffee News｜USDA 报告：印度 2026/27 年度咖啡产量预计下滑 6.8%",
+      "url": "https://dailycoffeenews.com/2026/11/30/coffee-production-in-india-down-nearly-7-as-arabica-declines/",
+      "date": "2026-11-30",
+      "type": "专业媒体公开报道"
+    },
+    "secweekNestle2026": {
+      "name": "SecurityWeek｜雀巢证实调查潜在网络攻击与数据窃取宣称",
+      "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
+      "date": "2026-12-08",
+      "type": "专业安全媒体报道"
     }
   },
   "prices": [
-    {
-      "month": "2025-11",
-      "value": 330.44,
-      "unit": "US cents/lb",
-      "source_url": "https://www.ico.org/documents/cy2025-26/cmr-1125-e.pdf",
-      "locator": "第 2 页，I-CIP 月均值",
-      "publication_date": null
-    },
     {
       "month": "2025-12",
       "value": 304.68,
@@ -273,6 +301,14 @@ window.COFFEE_YEAR_DATA = {
       "source_url": "https://ico.org/documents/cy2026-27/cmr-1026-e.pdf",
       "locator": "第 1 页，I-CIP 月均值",
       "publication_date": null
+    },
+    {
+      "month": "2026-11",
+      "value": 246,
+      "unit": "US cents/lb",
+      "source_url": "https://ico.org/documents/prices/I-CIP_11.2026.pdf",
+      "locator": "第 1 页，I-CIP 11 月均值（2026-12-02 更新）",
+      "publication_date": "2026-12-02"
     }
   ],
   "metrics": [
@@ -515,9 +551,227 @@ window.COFFEE_YEAR_DATA = {
       "period": "2025/26 咖啡年度（2025-10—2026-09）",
       "source": "icoOct2026",
       "note": "同比增长 12.3%，历史上首次突破 5,000 万袋；占全球生豆总出口（123.93 百万袋）的 40.4%"
+    },
+    {
+      "region": "全球",
+      "subject": "ICO 罗布斯塔分类指标价",
+      "metric": "11 月日均指标价",
+      "value": 150.56,
+      "unit": "US cents/lb",
+      "period": "2026-11",
+      "source": "icoNov2026",
+      "note": "较 10 月 164.19 美分／磅环比回落 8.3%；11 月内区间 136.29–159.25，同期 I-CIP 综合月均 246.00"
+    },
+    {
+      "region": "印度",
+      "subject": "USDA FAS 印度咖啡总产量",
+      "metric": "市场年度产量预测",
+      "value": 6.17,
+      "unit": "百万袋（60kg）",
+      "period": "2026/27 市场年度（USDA 半年报）",
+      "source": "dcnIndiaCrop2026",
+      "note": "较 2025/26 年度 662 万袋下降 6.8%；阿拉比卡下调至 142 万袋（同比降近 20%），罗布斯塔 475 万袋（−2%）"
     }
   ],
   "events": [
+    {
+      "id": "nestle-cyber-probe-2026",
+      "date": "2026-12-08",
+      "period": "2026-12-06—12-08 媒体披露与雀巢初步声明；勒索组织限期至 12 月 26 日",
+      "category": "企业动态",
+      "region": "全球／瑞士",
+      "tags": [
+        "雀巢",
+        "风险跟踪"
+      ],
+      "status": "公开报道已核对；事件调查进行中",
+      "title": "雀巢证实调查潜在网络攻击与数据窃取宣称，称现阶段正常运营未受影响",
+      "desc": "在黑客组织 Emperador 与 The Cabal 先后宣称从雀巢 Azure AD/Entra 目录窃取 51 GB（约 36 万份文件、超 98.7 万条员工与合作伙伴记录）并索要 8,000 万美元赎金后，雀巢 12 月 8 日证实正联合第三方网络安全专家评估，并表示目前未发现业务运营受影响。",
+      "impact": "雀巢旗下涵盖 Nespresso 与 Nescafé Dolce Gusto 两大胶囊体系；当前官方确认生产与供应照常运转，但后续合规与信息安全调查结果值得持续跟踪，切勿把黑客单方面宣称直接等同于已证实的断供或消费者数据泄露。",
+      "source": "secweekNestle2026",
+      "article": "group-history",
+      "sections": [
+        {
+          "title": "公开报道核对的事实与双方说法边界",
+          "kind": "来源事实与口径",
+          "text": "SecurityWeek 12 月 8 日报道，勒索组织 Emperador 于周末将雀巢列入暗网泄密站，宣称窃取 51 GB（约 36 万份文件、近 98.8 万条员工及合作方记录，涉及 Azure AD/Entra 目录、员工证件照与部分内部系统记录），并给出至 12 月 26 日的 8,000 万美元赎金期限；另一组织 The Cabal 亦于周一发布重叠宣称与样本。雀巢正式回应称已引入外部安全专家调查潜在网络安全事件，“现阶段未发现对运营造成影响，各项业务继续照常运行”。",
+          "refs": [
+            "secweekNestle2026"
+          ]
+        },
+        {
+          "title": "对胶囊与咖啡渠道经营的意义",
+          "kind": "本站分析；非供应链中断结论",
+          "text": "此类大型集团 IT 安全事件在未出现工厂、ERP 或物流停摆前，通常不会直接改变 Nespresso 或 Dolce Gusto 的零售供货与机型兼容边界。重点在于区分“黑客单方宣称”与“企业／监管最终核实范围”，避免渠道误判库存风险。"
+        },
+        {
+          "title": "下一步验证什么",
+          "kind": "范围与待核验事项",
+          "text": "待核验：雀巢官方后续通报、受影响系统是否波及供应链或 B2B 合作伙伴接口，以及欧洲／瑞士监管机构是否发布正式数据通报。"
+        }
+      ]
+    },
+    {
+      "id": "ico-nov-2026",
+      "date": "2026-12-02",
+      "period": "2026 年 11 月（11 月 2 日—11 月 30 日全部交易日）",
+      "category": "供应链",
+      "region": "全球",
+      "tags": [
+        "生豆价格",
+        "原料结构"
+      ],
+      "status": "ICO 官方 I-CIP 月度价格表 PDF 已逐项核对",
+      "title": "ICO 11 月指标价回落 5.8% 至 246.00 美分／磅，罗布斯塔月均降至 150.56 美分",
+      "desc": "ICO 12 月 2 日发布的 11 月指标价格表显示，I-CIP 月均降至 246.00 美分／磅（较 10 月 261.26 跌 5.8%），创 2025-12 以来 12 个月滚动低位；月内最低探至 235.23（11 月 24 日），月末收于 241.74 美分／磅。",
+      "impact": "罗布斯塔连续两月走弱（11 月均价 150.56，较 10 月 164.19 再降 8.3%），哥伦比亚水洗（339.23）、其他水洗（319.71）与巴西日晒（278.49）同步回落。国际生豆价回撤有助于缓和烘焙端远期采购压力，但不等于欧美零售熟豆或预装胶囊立刻降价。",
+      "source": "icoNov2026",
+      "article": "price-transmission",
+      "sections": [
+        {
+          "title": "官方价格表核对的 11 月核心数据",
+          "kind": "ICO 官方数据",
+          "text": "据 ICO 官方 PDF（I-CIP_11.2026.pdf，2026-12-02 更新），2026 年 11 月 I-CIP 综合指标月均 246.00 美分／磅（高点 254.88 于 11 月 2 日，低点 235.23 于 11 月 24 日，月末 11 月 30 日为 241.74）。四大分类月均值分别为：哥伦比亚水洗 339.23、其他水洗 319.71、巴西日晒 278.49、罗布斯塔 150.56 美分／磅（最低 136.29，最高 159.25）。",
+          "refs": [
+            "icoNov2026"
+          ]
+        },
+        {
+          "title": "12 个月连续价格走势与口径说明",
+          "kind": "数据滚动记录",
+          "text": "本页年度数据中的 ICO 12 个月连续价格已据此滚动更新为 2025-12—2026-11：过去 12 个月由 2025 年 12 月的 304.68 美分／磅逐步震荡回落至 2026 年 11 月的 246.00 美分／磅。需注意 2026 年 11 月完整月报（CMR，含库存与出口明细）尚未发布，本条仅记录官方已发布的日度／月度价格表数据。",
+          "refs": [
+            "icoNov2026",
+            "icoOct2026"
+          ]
+        },
+        {
+          "title": "对胶囊与咖啡豆经营的意义",
+          "kind": "本站分析；非采购报价",
+          "text": "生豆价格自高位回调后，预装胶囊与袋装烘焙豆零售价往往具有向下粘性，短期内可填充胶囊的“每杯成本差”仍取决于当地终端零售胶囊定价与烘焙豆粉价差。"
+        }
+      ]
+    },
+    {
+      "id": "kdp-board-split-2026",
+      "date": "2026-11-30",
+      "period": "2026-11-30 公告；4 名新独立董事于 2026-12-01 生效；目标 2027 年初完成分拆",
+      "category": "企业动态",
+      "region": "美国／全球",
+      "tags": [
+        "KDP",
+        "集团分拆"
+      ],
+      "status": "KDP 官方新闻稿已核对；分拆尚待 2027 年初落地",
+      "title": "KDP 任命 4 名新独立董事（12 月 1 日生效），推进 2027 年初分拆全球咖啡公司",
+      "desc": "Keurig Dr Pepper（KDP）11 月 30 日宣布任命 Emmanuel Babeau、Leanne Caret、Jennifer Daniels 与 Michael Zechmeister 四名新独立董事，为 2027 年初分拆为 Beverage Co. 与 Global Coffee Co. 完善董事会治理。",
+      "impact": "继 10 月任命未来 Global Coffee Co. CEO（Russ Torres）及 10 月底推出 Keurig Alta 系统后，董事会补强标志着分拆进入执行冲刺阶段；独立后的全球咖啡公司将同时统筹 K-Cup、Alta 与原 JDE Peet’s 旗下胶囊及咖啡业务。",
+      "source": "kdpBoard2026",
+      "article": "group-history",
+      "sections": [
+        {
+          "title": "官方公告确认了什么",
+          "kind": "来源事实与日期",
+          "text": "KDP 于 2026 年 11 月 30 日通过官方新闻中心披露，任命四名新独立董事（Emmanuel Babeau、Leanne Caret、Jennifer Daniels、Michael Zechmeister），自 2026 年 12 月 1 日起加入董事会，旨在强化公司按计划于 2027 年初拆分为两家独立上市公司（北美饮料公司 Beverage Co. 与全球咖啡公司 Global Coffee Co.）前的治理与跨国经营经验。",
+          "refs": [
+            "kdpBoard2026",
+            "kdpCoffeeCEO"
+          ]
+        },
+        {
+          "title": "对胶囊与单杯系统的经营观察",
+          "kind": "本站分析；非财报指引",
+          "text": "分拆后 Global Coffee Co. 将以纯咖啡业务直面资本市场考核，单杯系统毛利、K-Cup 自有品牌竞争、Keurig Alta 新平台推广以及欧洲 L’OR／Tassimo／Senseo 资产协同，都将成为核心业绩焦点。"
+        },
+        {
+          "title": "下一步验证什么",
+          "kind": "范围与待核验事项",
+          "text": "待核验：2027 年初分拆最终交割时间表、Global Coffee Co. 独立上市文件披露的分系统收入拆分，以及各胶囊产品线资本开支重点。"
+        }
+      ]
+    },
+    {
+      "id": "india-crop-decline-2026",
+      "date": "2026-11-30",
+      "period": "2026/27 市场年度预测（USDA FAS 新德里半年报）",
+      "category": "供应链",
+      "region": "印度／全球",
+      "tags": [
+        "产区供给",
+        "农残合规"
+      ],
+      "status": "公开报道与 USDA 半年报摘录已核对",
+      "title": "USDA 报告：印度 2026/27 年度咖啡产量预计下滑 6.8%，阿拉比卡减产近两成并受欧盟农残退运困扰",
+      "desc": "Daily Coffee News 11 月 30 日援引 USDA FAS 新德里半年报称，印度 2026/27 年度咖啡总产量预计降至 617 万袋（较上季 662 万袋降 6.8%），其中阿拉比卡下调至 142 万袋（同比降近 20%），罗布斯塔 475 万袋（−2%）。",
+      "impact": "印度水洗罗布斯塔（如 Robusta Parchment AB）是意大利浓缩咖啡与部分欧洲胶囊拼配的重要高溢价原料；同时过去一年约 75 批（1,500 公吨）印度阿拉比卡因毒死蜱超标在欧盟（主要为意、瑞）被拒，凸显欧盟合规门槛对产区出口结构的实际冲击。",
+      "source": "dcnIndiaCrop2026",
+      "article": "price-transmission",
+      "sections": [
+        {
+          "title": "报告披露的产销与贸易数字",
+          "kind": "来源事实与口径",
+          "text": "据 USDA FAS 新德里半年报，印度 2026/27 市场年度产量预测为 617 万袋（60kg 袋），虽较 5 月初估（614 万袋）略增 3 万袋，但仍比 2025/26 年度（662 万袋）减少 45 万袋（−6.8%）。6—7 月降雨不足拖累阿拉比卡果实发育，产量预测由 156 万袋下调至 142 万袋（同比降近 20%）；罗布斯塔由 458 万袋上调至 475 万袋（仍同比降 2%）。总出口预计 639 万袋（同比 −9%），而用于加工再出口的咖啡进口预测上调 20% 至 167 万袋。",
+          "refs": [
+            "dcnIndiaCrop2026"
+          ]
+        },
+        {
+          "title": "欧盟农残拒收对欧洲拼配与合规的警示",
+          "kind": "合规与原料结构观察",
+          "text": "报告指出，用于防治咖啡白茎螟的毒死蜱（chlorpyrifos）在欧盟农业禁用且最大残留限量低至 0.01 mg/kg；贸易人士反馈过去一年约有 75 批、总计 1,500 公吨印度货物主要在意大利和瑞士遭拒收，促使欧洲买家大幅削减印度水洗阿拉比卡采购。与此同时，印度高端水洗罗布斯塔仍受意大利意式拼配商青睐。",
+          "refs": [
+            "dcnIndiaCrop2026"
+          ]
+        },
+        {
+          "title": "对上游与零售端的关联解读",
+          "kind": "本站分析；非价格预测",
+          "text": "结合同日巴西产区农艺师对 2027 产季反常降雨与落果的田间预警可见，尽管 ICO 11 月生豆指标价出现阶段性回调，但区域性气候与欧盟农残／EUDR 合规摩擦仍在持续重塑全球阿拉比卡与高端罗布斯塔的可用供给。"
+        }
+      ]
+    },
+    {
+      "id": "lavazza-ivs-clearance-2026",
+      "date": "2026-11-26",
+      "period": "2026-11-26 欧盟委员会无条件放行；目标 2027 年完成全资接管",
+      "category": "企业动态",
+      "region": "欧洲／意大利",
+      "tags": [
+        "拉瓦萨",
+        "欧洲商用渠道"
+      ],
+      "status": "欧盟反垄断审批已获批；后续交割待 2027 年落地",
+      "title": "欧盟委员会无条件批准拉瓦萨集团（Lavazza）全资控股自动售饮巨头 IVS Group",
+      "desc": "11 月 26 日，欧盟委员会依据《欧盟合并条例》简易审查程序，无条件批准意大利 Luigi Lavazza S.p.A. 收购卢森堡 IVS Group S.A. 单独控制权，为拉瓦萨 2027 年完成全面接管、跃居欧洲头部自动售饮运营商扫清监管障碍。",
+      "impact": "IVS Group 长期深耕意大利、法国、西班牙等欧洲自动售货与办公室饮品渠道；拉瓦萨拿下单独控制权后，其全豆、商用胶囊（BLUE / Espresso Point）与售饮终端协同将明显增强，但与家用 A Modo Mio 及第三方可填充胶囊仍分属不同渠道体系。",
+      "source": "ecLavazzaIvs2026",
+      "article": "lavazza-results",
+      "sections": [
+        {
+          "title": "欧盟委员会审批确认了什么",
+          "kind": "来源事实与监管决定",
+          "text": "据 Eunews 11 月 26 日与 World Coffee Portal 11 月 27 日报道，欧盟委员会依据《欧盟合并条例》（Regulation (EC) No 139/2004）简易合并审查程序，于 11 月 26 日无条件批准 Luigi Lavazza S.p.A. 取得 IVS Group S.A. 单独控制权。该交易主要涉及饮料与零食自动售货机的安装、维护与运营；欧盟委员会认定交易后双方合并市场地位有限、对市场结构影响可控，不构成竞争担忧。",
+          "refs": [
+            "ecLavazzaIvs2026",
+            "wcpLavazzaIvs2026"
+          ]
+        },
+        {
+          "title": "放在欧洲办公与商用设备整合周期中看",
+          "kind": "本站分析；非市占率统计",
+          "text": "2026 年 11 月下旬欧洲商用咖啡与自动售饮领域连续出现大额资本动作：前有凯雷与 Park Square 拟收购意大利 Evoca 咖啡机集团母公司，后有拉瓦萨全资控股 IVS Group 获欧盟放行。头部烘培集团正向“设备＋运营点位＋咖啡耗材”一体化延伸，强化离家消费（Out-of-Home）锁定力。",
+          "refs": [
+            "evocaAcq2026",
+            "lavazza"
+          ]
+        },
+        {
+          "title": "下一步验证什么",
+          "kind": "范围与待核验事项",
+          "text": "待核验：2027 年交易最终交割时间、IVS 并表后对拉瓦萨集团营收与利润结构的具体拉动，以及商用自动售饮机端是否加速向全豆或专用胶囊切换。"
+        }
+      ]
+    },
     {
       "id": "evoca-acquisition-2026",
       "date": "2026-11-23",
@@ -1516,5 +1770,5 @@ window.COFFEE_YEAR_DATA = {
       ]
     }
   ],
-  "news_checked_on": "2026-11-30"
+  "news_checked_on": "2026-12-08"
 };
