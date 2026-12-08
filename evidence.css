@@ -33,3 +33,6 @@
 
 .machine-type-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.machine-type-filters .machine-type-card{padding:13px 15px;font-size:12px;line-height:1.7}.machine-type-filters small{display:block;margin-top:5px}.machine-type-filters .selected{border-color:var(--green);background:var(--soft)}@media(max-width:600px){.machine-type-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.machine-type-filters .machine-type-card{padding:10px;font-size:10px}}
 .boot-status,.boot-error{background:#fff;border:1px solid var(--line);border-radius:12px;padding:28px 24px;margin:24px 0;line-height:1.9}.boot-status b,.boot-error h2{display:block;font-size:18px;color:var(--green);margin-bottom:8px}.boot-status p,.boot-error p{font-size:13px;color:var(--muted)}.boot-error{border-color:#d8b796;background:#fdfaf5}.boot-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.boot-actions .pill{color:var(--green);display:inline-block}
+.news-card,.article-card,.company-card,.commerce-platform-card,.review-product,.policy-card,.research-source-list article{content-visibility:auto;contain-intrinsic-size:auto 220px}
+.store-research-table{contain:style}
+.feed-cache-note{color:#8b642c!important;font-weight:600}
